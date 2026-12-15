@@ -1,0 +1,71 @@
+{
+  "id": "einheit-01",
+  "titel": "Sich vorstellen",
+  "niveau": "A1",
+  "status": { "pruefung": "ungeprueft", "datum": null, "pruefer": null },
+  "dialoge": [
+    {
+      "id": "d1",
+      "titel": "Zwei Personen lernen sich kennen",
+      "zeilen": [
+        { "sprecher": "Marco", "it": "Ciao! Mi chiamo Marco. E tu?", "de": "Hallo! Ich heiße Marco. Und du?" },
+        { "sprecher": "Anna", "it": "Ciao, Marco! Mi chiamo Anna. Sono di Berlino.", "de": "Hallo, Marco! Ich heiße Anna. Ich komme aus Berlin." },
+        { "sprecher": "Marco", "it": "Piacere, Anna! Io sono di Roma.", "de": "Freut mich, Anna! Ich komme aus Rom." }
+      ]
+    }
+  ],
+  "erklaerungen": [
+    {
+      "id": "e1",
+      "titel": "Ich heiße ...",
+      "kurz": "Mi chiamo Anna heißt „Ich heiße Anna“. Wörtlich bedeutet es „ich rufe mich Anna“, aber du lernst es als feste Wendung. Das Wort für „ich“ (io) lässt man meist weg.",
+      "mehr": "Im Italienischen zeigt schon die Verbform, wer gemeint ist. Deshalb braucht man io, tu und so weiter nur zur Betonung."
+    },
+    {
+      "id": "e2",
+      "titel": "Ich bin / du bist",
+      "kurz": "Sono di Roma heißt „Ich komme aus Rom“, wörtlich „ich bin aus Rom“. Sono ist „ich bin“, sei ist „du bist“ und è ist „er/sie ist“. Alle drei gehören zum Verb essere (sein)."
+    },
+    {
+      "id": "e3",
+      "titel": "Aussprache",
+      "kurz": "Ch vor e und i klingt wie k, zum Beispiel in chiamo. Das c in piacere klingt dagegen wie „tsch“. Doppelte Buchstaben wie das nn in Anna werden länger gesprochen."
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a1", "typ": "auswahl",
+      "frage": "Wie sagst du „Ich heiße Marco“?",
+      "optionen": ["Mi chiamo Marco", "Sei Marco", "Sono chiamo Marco"],
+      "richtig": 0
+    },
+    {
+      "id": "a2", "typ": "luecke",
+      "satz": "Io ___ di Berlino.",
+      "erlaubt": ["sono"]
+    },
+    {
+      "id": "a3", "typ": "luecke",
+      "satz": "Tu ___ di Roma.",
+      "erlaubt": ["sei"]
+    },
+    {
+      "id": "a4", "typ": "ordnen",
+      "de": "Ich heiße Anna.",
+      "woerter": ["chiamo", "Anna", "Mi"],
+      "erlaubt": ["Mi chiamo Anna"]
+    },
+    {
+      "id": "a5", "typ": "freitext",
+      "frage": "Schreibe auf Italienisch: Ich komme aus Rom.",
+      "erlaubt": ["Sono di Roma", "Io sono di Roma"],
+      "muster": "Sono di Roma."
+    },
+    {
+      "id": "a6", "typ": "freitext",
+      "frage": "Schreibe auf Italienisch: Ich heiße Luca.",
+      "erlaubt": ["Mi chiamo Luca", "Io mi chiamo Luca"],
+      "muster": "Mi chiamo Luca."
+    }
+  ]
+}
