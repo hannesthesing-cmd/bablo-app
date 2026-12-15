@@ -38,6 +38,68 @@
           "de": "Gern geschehen!"
         }
       ]
+    },
+    {
+      "id": "d2",
+      "titel": "Zwei Getränke und die Rechnung",
+      "zeilen": [
+        {
+          "sprecher": "Cameriere",
+          "it": "Buonasera! Cosa prende?",
+          "de": "Guten Abend! Was nehmen Sie?"
+        },
+        {
+          "sprecher": "Marco",
+          "it": "Per me un tè, per favore.",
+          "de": "Für mich einen Tee, bitte."
+        },
+        {
+          "sprecher": "Anna",
+          "it": "E per me una limonata.",
+          "de": "Und für mich eine Limonade."
+        },
+        {
+          "sprecher": "Cameriere",
+          "it": "Subito! Ecco il tè e la limonata.",
+          "de": "Sofort! Hier sind der Tee und die Limonade."
+        },
+        {
+          "sprecher": "Marco",
+          "it": "Il conto, per favore.",
+          "de": "Die Rechnung, bitte."
+        },
+        {
+          "sprecher": "Cameriere",
+          "it": "Ecco il conto. Sono otto euro.",
+          "de": "Hier ist die Rechnung. Das macht acht Euro."
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "titel": "Ein Cornetto bestellen",
+      "zeilen": [
+        {
+          "sprecher": "Anna",
+          "it": "Un cornetto, per favore.",
+          "de": "Ein Hörnchen, bitte."
+        },
+        {
+          "sprecher": "Cameriere",
+          "it": "Con crema o con marmellata?",
+          "de": "Mit Creme oder mit Marmelade?"
+        },
+        {
+          "sprecher": "Anna",
+          "it": "Con marmellata, grazie.",
+          "de": "Mit Marmelade, danke."
+        },
+        {
+          "sprecher": "Cameriere",
+          "it": "Ecco a Lei.",
+          "de": "Bitte sehr."
+        }
+      ]
     }
   ],
   "erklaerungen": [
@@ -56,6 +118,21 @@
       "id": "e3",
       "titel": "Aussprache",
       "kurz": "Bei caffè liegt die Betonung auf dem è am Ende, der Akzent zeigt das. Das doppelte f wird länger gesprochen. Auch pizza hat einen langen z-Laut, der wie ts klingt."
+    },
+    {
+      "id": "e4",
+      "titel": "Ecco: hier ist",
+      "kurz": "Ecco heißt „hier ist“ und zeigt etwas, zum Beispiel Ecco il caffè und Ecco la pizza. Danach kommt das Ding mit seinem Artikel."
+    },
+    {
+      "id": "e5",
+      "titel": "Mehrzahl",
+      "kurz": "Bei der Mehrzahl wird -o zu -i und -a zu -e: un cornetto, due cornetti; una pizza, due pizze. Wörter mit Akzent am Ende wie caffè bleiben gleich: due caffè."
+    },
+    {
+      "id": "e6",
+      "titel": "Mit und ohne",
+      "kurz": "Con heißt „mit“ und senza heißt „ohne“. Un caffè senza zucchero ist ein Kaffee ohne Zucker."
     }
   ],
   "aufgaben": [
@@ -126,6 +203,246 @@
         "Grazie"
       ],
       "muster": "Grazie!"
+    },
+    {
+      "id": "a8",
+      "typ": "fehlerjagd",
+      "frage": "In diesem Satz steckt ein Fehler. Schreibe ihn richtig auf.",
+      "satz": "Vorrei una caffè.",
+      "erlaubt": [
+        "Vorrei un caffè"
+      ],
+      "erklaerung": "Caffè ist männlich, deshalb un und nicht una."
+    },
+    {
+      "id": "a9",
+      "typ": "fehlerjagd",
+      "frage": "In diesem Satz steckt ein Fehler. Schreibe ihn richtig auf.",
+      "satz": "Ecco la caffè.",
+      "erlaubt": [
+        "Ecco il caffè"
+      ],
+      "erklaerung": "Caffè ist männlich, also il caffè."
+    },
+    {
+      "id": "a10",
+      "typ": "fehlerjagd",
+      "frage": "In diesem Satz steckt ein Fehler. Schreibe ihn richtig auf.",
+      "satz": "Due pizza, per favore.",
+      "erlaubt": [
+        "Due pizze, per favore",
+        "Due pizze per favore"
+      ],
+      "erklaerung": "Nach due steht die Mehrzahl: aus pizza wird pizze."
+    },
+    {
+      "id": "a11",
+      "typ": "gespraech",
+      "frage": "Was passt als Antwort?",
+      "kontext": [
+        {
+          "sprecher": "Cameriere",
+          "it": "Buongiorno! Cosa prende?",
+          "de": "Guten Tag! Was nehmen Sie?"
+        }
+      ],
+      "luecke_sprecher": "Du",
+      "optionen": [
+        "Vorrei un caffè, per favore.",
+        "Sono un caffè.",
+        "Ho caffè venti."
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine Bestellung beginnt mit Vorrei ... und endet mit per favore."
+    },
+    {
+      "id": "a12",
+      "typ": "gespraech",
+      "frage": "Was passt als Antwort?",
+      "kontext": [
+        {
+          "sprecher": "Anna",
+          "it": "Grazie!",
+          "de": "Danke!"
+        }
+      ],
+      "luecke_sprecher": "Du",
+      "optionen": [
+        "Prego!",
+        "Scusi!",
+        "Buonanotte!"
+      ],
+      "richtig": 0,
+      "erklaerung": "Auf Grazie! antwortest du mit Prego!"
+    },
+    {
+      "id": "a13",
+      "typ": "gespraech",
+      "frage": "Was passt als Antwort?",
+      "kontext": [
+        {
+          "sprecher": "Cameriere",
+          "it": "Ecco il conto. Sono otto euro.",
+          "de": "Hier ist die Rechnung. Das macht acht Euro."
+        }
+      ],
+      "luecke_sprecher": "Du",
+      "optionen": [
+        "Ecco a Lei. Grazie!",
+        "Vorrei otto euro.",
+        "Mi chiamo otto."
+      ],
+      "richtig": 0,
+      "erklaerung": "Beim Bezahlen reichst du das Geld mit Ecco a Lei und bedankst dich."
+    },
+    {
+      "id": "a14",
+      "typ": "auswahl",
+      "frage": "Wie sagt man „zwei Kaffee“?",
+      "optionen": [
+        "due caffè",
+        "due caffi",
+        "due caffe"
+      ],
+      "richtig": 0
+    },
+    {
+      "id": "a15",
+      "typ": "luecke",
+      "satz": "Ecco ___ pizza.",
+      "erlaubt": [
+        "la"
+      ]
+    },
+    {
+      "id": "a16",
+      "typ": "freitext",
+      "frage": "Schreibe auf Italienisch: Zwei Kaffee, bitte.",
+      "erlaubt": [
+        "Due caffè, per favore",
+        "Due caffè per favore",
+        "Per favore, due caffè"
+      ],
+      "muster": "Due caffè, per favore."
+    }
+  ],
+  "vokabeln": [
+    {
+      "it": "il caffè",
+      "de": "der Kaffee",
+      "beispiel_it": "Vorrei un caffè.",
+      "beispiel_de": "Ich hätte gern einen Kaffee."
+    },
+    {
+      "it": "il tè",
+      "de": "der Tee",
+      "beispiel_it": "Per me un tè, per favore.",
+      "beispiel_de": "Für mich einen Tee, bitte."
+    },
+    {
+      "it": "la limonata",
+      "de": "die Limonade",
+      "beispiel_it": "E per me una limonata.",
+      "beispiel_de": "Und für mich eine Limonade."
+    },
+    {
+      "it": "la birra",
+      "de": "das Bier",
+      "beispiel_it": "Una birra, per favore.",
+      "beispiel_de": "Ein Bier, bitte."
+    },
+    {
+      "it": "l'acqua",
+      "de": "das Wasser",
+      "beispiel_it": "Un'acqua, per favore.",
+      "beispiel_de": "Ein Wasser, bitte."
+    },
+    {
+      "it": "la pizza",
+      "de": "die Pizza",
+      "beispiel_it": "Vorrei una pizza.",
+      "beispiel_de": "Ich hätte gern eine Pizza."
+    },
+    {
+      "it": "il cornetto",
+      "de": "das Hörnchen",
+      "beispiel_it": "Un cornetto con marmellata.",
+      "beispiel_de": "Ein Hörnchen mit Marmelade.",
+      "alt_de": [
+        "das Croissant"
+      ]
+    },
+    {
+      "it": "la marmellata",
+      "de": "die Marmelade",
+      "beispiel_it": "Con marmellata, grazie.",
+      "beispiel_de": "Mit Marmelade, danke."
+    },
+    {
+      "it": "la crema",
+      "de": "die Creme",
+      "beispiel_it": "Un cornetto con crema.",
+      "beispiel_de": "Ein Hörnchen mit Creme."
+    },
+    {
+      "it": "lo zucchero",
+      "de": "der Zucker",
+      "beispiel_it": "Un caffè senza zucchero.",
+      "beispiel_de": "Ein Kaffee ohne Zucker."
+    },
+    {
+      "it": "il conto",
+      "de": "die Rechnung",
+      "beispiel_it": "Il conto, per favore.",
+      "beispiel_de": "Die Rechnung, bitte."
+    },
+    {
+      "it": "l'euro",
+      "de": "der Euro",
+      "beispiel_it": "Sono otto euro.",
+      "beispiel_de": "Das macht acht Euro."
+    },
+    {
+      "it": "il cameriere",
+      "de": "der Kellner",
+      "beispiel_it": "Il cameriere è di Roma.",
+      "beispiel_de": "Der Kellner kommt aus Rom."
+    },
+    {
+      "it": "con",
+      "de": "mit",
+      "beispiel_it": "Un cornetto con crema.",
+      "beispiel_de": "Ein Hörnchen mit Creme."
+    },
+    {
+      "it": "senza",
+      "de": "ohne",
+      "beispiel_it": "Un caffè senza zucchero.",
+      "beispiel_de": "Ein Kaffee ohne Zucker."
+    },
+    {
+      "it": "vorrei",
+      "de": "ich hätte gern",
+      "beispiel_it": "Vorrei un tè.",
+      "beispiel_de": "Ich hätte gern einen Tee.",
+      "alt_de": [
+        "ich möchte"
+      ]
+    },
+    {
+      "it": "ecco",
+      "de": "hier ist",
+      "beispiel_it": "Ecco il caffè.",
+      "beispiel_de": "Hier ist der Kaffee.",
+      "alt_de": [
+        "da ist"
+      ]
+    },
+    {
+      "it": "subito",
+      "de": "sofort",
+      "beispiel_it": "Subito, signora!",
+      "beispiel_de": "Sofort, gnädige Frau!"
     }
   ]
 }

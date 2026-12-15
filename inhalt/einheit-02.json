@@ -49,6 +49,37 @@
           "de": "Sehr gut. Auf Wiedersehen!"
         }
       ]
+    },
+    {
+      "id": "d3",
+      "titel": "Am Abend",
+      "zeilen": [
+        {
+          "sprecher": "Luca",
+          "it": "Buonasera, Anna!",
+          "de": "Guten Abend, Anna!"
+        },
+        {
+          "sprecher": "Anna",
+          "it": "Buonasera, Luca! Come va?",
+          "de": "Guten Abend, Luca! Wie läuft es?"
+        },
+        {
+          "sprecher": "Luca",
+          "it": "Tutto bene, grazie.",
+          "de": "Alles gut, danke."
+        },
+        {
+          "sprecher": "Anna",
+          "it": "Allora, a domani!",
+          "de": "Also, bis morgen!"
+        },
+        {
+          "sprecher": "Luca",
+          "it": "A domani! Buonanotte!",
+          "de": "Bis morgen! Gute Nacht!"
+        }
+      ]
     }
   ],
   "erklaerungen": [
@@ -67,6 +98,16 @@
       "id": "e3",
       "titel": "Danke und bitte",
       "kurz": "Grazie heißt „danke“, prego heißt „bitte“ oder „gern geschehen“. Per favore heißt „bitte“, wenn man etwas erbittet. Das z in grazie wird wie ts gesprochen."
+    },
+    {
+      "id": "e4",
+      "titel": "Wie geht es dir?",
+      "kurz": "Auf Come stai (Wie geht es dir) antwortest du mit Sto bene (gut), così così (so lala) oder Sto male (schlecht). Come va passt fast immer und heißt „Wie läuft es“. Mit molto verstärkst du: Sto molto bene."
+    },
+    {
+      "id": "e5",
+      "titel": "Entschuldigung",
+      "kurz": "Scusa sagt man unter Freunden, Scusi zu Fremden oder Älteren. Beides heißt „Entschuldigung“. Das passt zu tu und Lei, also zu du und Sie."
     }
   ],
   "aufgaben": [
@@ -139,6 +180,223 @@
         "Come sta"
       ],
       "muster": "Come sta?"
+    },
+    {
+      "id": "a8",
+      "typ": "fehlerjagd",
+      "frage": "In diesem Satz steckt ein Fehler. Schreibe ihn richtig auf.",
+      "satz": "Buongiorno, signora! Come stai?",
+      "erlaubt": [
+        "Buongiorno, signora! Come sta?",
+        "Buongiorno signora come sta"
+      ],
+      "erklaerung": "Eine Frau, die du siezt, fragst du Come sta? Come stai? ist nur für Freunde."
+    },
+    {
+      "id": "a9",
+      "typ": "fehlerjagd",
+      "frage": "In diesem Satz steckt ein Fehler. Schreibe ihn richtig auf.",
+      "satz": "Io ho bene.",
+      "erlaubt": [
+        "Io sto bene",
+        "Sto bene"
+      ],
+      "erklaerung": "Wie es einem geht, sagt man mit stare: Sto bene. „Ich habe gut“ gibt es im Italienischen nicht."
+    },
+    {
+      "id": "a10",
+      "typ": "gespraech",
+      "frage": "Was passt als Antwort?",
+      "kontext": [
+        {
+          "sprecher": "Anna",
+          "it": "Ciao! Come stai?",
+          "de": "Hallo! Wie geht es dir?"
+        }
+      ],
+      "luecke_sprecher": "Du",
+      "optionen": [
+        "Sto bene, grazie. E tu?",
+        "Buonasera, signora.",
+        "Arrivederci, grazie."
+      ],
+      "richtig": 0,
+      "erklaerung": "Unter Freunden antwortest du auf Come stai? mit Sto bene, grazie. E tu?"
+    },
+    {
+      "id": "a11",
+      "typ": "gespraech",
+      "frage": "Was passt als Antwort?",
+      "kontext": [
+        {
+          "sprecher": "Signora Rossi",
+          "it": "Buongiorno! Come sta?",
+          "de": "Guten Tag! Wie geht es Ihnen?"
+        }
+      ],
+      "luecke_sprecher": "Du",
+      "optionen": [
+        "Bene, grazie. E Lei?",
+        "Bene, grazie. E tu?",
+        "Ciao, sto bene."
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine Frau, die du siezt, fragst du zurück mit E Lei? (nicht E tu?)."
+    },
+    {
+      "id": "a12",
+      "typ": "auswahl",
+      "frage": "Wie sagst du „Gute Nacht“?",
+      "optionen": [
+        "Buonasera",
+        "Buonanotte",
+        "Buongiorno"
+      ],
+      "richtig": 1
+    },
+    {
+      "id": "a13",
+      "typ": "auswahl",
+      "frage": "Jemand sagt „Grazie“. Was antwortest du?",
+      "optionen": [
+        "Prego",
+        "Scusi",
+        "Ciao"
+      ],
+      "richtig": 0
+    },
+    {
+      "id": "a14",
+      "typ": "luecke",
+      "satz": "Per ___, signora.",
+      "erlaubt": [
+        "favore"
+      ]
+    },
+    {
+      "id": "a15",
+      "typ": "freitext",
+      "frage": "Schreibe auf Italienisch: Guten Abend!",
+      "erlaubt": [
+        "Buonasera"
+      ],
+      "muster": "Buonasera!"
+    },
+    {
+      "id": "a16",
+      "typ": "freitext",
+      "frage": "Schreibe auf Italienisch: Entschuldigen Sie!",
+      "erlaubt": [
+        "Scusi"
+      ],
+      "muster": "Scusi!"
+    }
+  ],
+  "vokabeln": [
+    {
+      "it": "buongiorno",
+      "de": "guten Tag",
+      "beispiel_it": "Buongiorno, signora!",
+      "beispiel_de": "Guten Tag, gnädige Frau!",
+      "alt_de": [
+        "guten Morgen"
+      ]
+    },
+    {
+      "it": "buonasera",
+      "de": "guten Abend",
+      "beispiel_it": "Buonasera, Luca!",
+      "beispiel_de": "Guten Abend, Luca!"
+    },
+    {
+      "it": "buonanotte",
+      "de": "gute Nacht",
+      "beispiel_it": "Buonanotte, Anna!",
+      "beispiel_de": "Gute Nacht, Anna!"
+    },
+    {
+      "it": "arrivederci",
+      "de": "auf Wiedersehen",
+      "beispiel_it": "Arrivederci, signora Rossi!",
+      "beispiel_de": "Auf Wiedersehen, Frau Rossi!"
+    },
+    {
+      "it": "a domani",
+      "de": "bis morgen",
+      "beispiel_it": "Ciao, a domani!",
+      "beispiel_de": "Tschüss, bis morgen!"
+    },
+    {
+      "it": "grazie",
+      "de": "danke",
+      "beispiel_it": "Grazie, Anna!",
+      "beispiel_de": "Danke, Anna!"
+    },
+    {
+      "it": "prego",
+      "de": "bitte",
+      "beispiel_it": "Grazie! – Prego!",
+      "beispiel_de": "Danke! – Bitte!",
+      "alt_de": [
+        "gern geschehen"
+      ]
+    },
+    {
+      "it": "per favore",
+      "de": "bitte",
+      "beispiel_it": "Un caffè, per favore.",
+      "beispiel_de": "Einen Kaffee, bitte."
+    },
+    {
+      "it": "scusa",
+      "de": "entschuldige",
+      "beispiel_it": "Scusa, Marco!",
+      "beispiel_de": "Entschuldige, Marco!"
+    },
+    {
+      "it": "scusi",
+      "de": "entschuldigen Sie",
+      "beispiel_it": "Scusi, signora!",
+      "beispiel_de": "Entschuldigen Sie, gnädige Frau!"
+    },
+    {
+      "it": "bene",
+      "de": "gut",
+      "beispiel_it": "Sto bene, grazie.",
+      "beispiel_de": "Mir geht es gut, danke."
+    },
+    {
+      "it": "male",
+      "de": "schlecht",
+      "beispiel_it": "Sto male.",
+      "beispiel_de": "Mir geht es schlecht."
+    },
+    {
+      "it": "molto",
+      "de": "sehr",
+      "beispiel_it": "Sto molto bene.",
+      "beispiel_de": "Mir geht es sehr gut."
+    },
+    {
+      "it": "come",
+      "de": "wie",
+      "beispiel_it": "Come stai?",
+      "beispiel_de": "Wie geht es dir?"
+    },
+    {
+      "it": "la signora",
+      "de": "die Dame",
+      "beispiel_it": "La signora Rossi è di Roma.",
+      "beispiel_de": "Frau Rossi kommt aus Rom.",
+      "alt_de": [
+        "die Frau"
+      ]
+    },
+    {
+      "it": "il signore",
+      "de": "der Herr",
+      "beispiel_it": "Il signore è di Milano.",
+      "beispiel_de": "Der Herr kommt aus Mailand."
     }
   ]
 }

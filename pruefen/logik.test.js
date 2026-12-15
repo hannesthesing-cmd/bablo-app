@@ -75,8 +75,11 @@ test('Erklärungen haben höchstens drei Sätze', () => {
 test('Aufgaben haben alle nötigen Felder', () => {
   for (const u of alle) for (const a of u.aufgaben) {
     const wo = u.id + '/' + a.id;
-    if (a.typ === 'auswahl') assert.ok(a.optionen && a.optionen[a.richtig] !== undefined, wo);
+    assert.ok(['auswahl', 'luecke', 'ordnen', 'freitext', 'fehlerjagd', 'gespraech'].includes(a.typ), wo + ' unbekannter Typ');
+    if (a.typ === 'auswahl' || a.typ === 'gespraech') assert.ok(a.optionen && a.optionen[a.richtig] !== undefined, wo);
     else assert.ok(Array.isArray(a.erlaubt) && a.erlaubt.length > 0, wo);
+    if (a.typ === 'fehlerjagd') assert.ok(a.satz && a.erklaerung, wo);
+    if (a.typ === 'gespraech') assert.ok(Array.isArray(a.kontext) && a.kontext.length > 0 && a.erklaerung, wo);
     if (a.typ === 'luecke') assert.ok(a.satz.includes('___'), wo);
     if (a.typ === 'ordnen') {
       const sortiert = (x) => x.join(' ').split(' ').sort().join(' ');
@@ -125,4 +128,34 @@ test('Wiederholung: überfällige zuerst (älteste vorn), dann neue, nichts Nich
 test('IDs sind eindeutig je Einheit', () => {
   assert.notStrictEqual(L.vokabelId({ id: 'e1' }, { it: 'ciao' }), L.vokabelId({ id: 'e2' }, { it: 'ciao' }));
   assert.notStrictEqual(L.aufgabeId({ id: 'e1' }, { id: 'a1' }), L.aufgabeId({ id: 'e1' }, { id: 'a2' }));
+});
+
+test('Vokabeln: Pflichtfelder, Beispielsatz, keine Doppelten', () => {
+  for (const u of alle) {
+    assert.ok(Array.isArray(u.vokabeln) && u.vokabeln.length >= 12, u.id + ' braucht mindestens 12 Vokabeln');
+    const gesehen = new Set();
+    for (const k of u.vokabeln) {
+      const wo = u.id + '/' + k.it;
+      assert.ok(k.it && k.de && k.beispiel_it && k.beispiel_de, wo + ' unvollständig');
+      assert.ok(!gesehen.has(k.it), wo + ' doppelt');
+      gesehen.add(k.it);
+    }
+  }
+});
+
+test('Jede Einheit hat mindestens 2 Dialoge, 12 Aufgaben und alle Methoden', () => {
+  for (const u of alle) {
+    assert.ok(u.dialoge.length >= 2, u.id + ' Dialoge');
+    assert.ok(u.aufgaben.length >= 12, u.id + ' Aufgaben');
+    for (const typ of ['fehlerjagd', 'gespraech', 'freitext', 'luecke', 'ordnen', 'auswahl']) {
+      assert.ok(u.aufgaben.some((a) => a.typ === typ), u.id + ' ohne ' + typ);
+    }
+  }
+});
+
+test('Aufgaben-IDs sind je Einheit eindeutig (wichtig für die Wiederholung)', () => {
+  for (const u of alle) {
+    const ids = u.aufgaben.map((a) => a.id);
+    assert.strictEqual(new Set(ids).size, ids.length, u.id);
+  }
 });

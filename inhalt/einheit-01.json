@@ -2,15 +2,83 @@
   "id": "einheit-01",
   "titel": "Sich vorstellen",
   "niveau": "A1",
-  "status": { "pruefung": "ungeprueft", "datum": null, "pruefer": null },
+  "status": {
+    "pruefung": "ungeprueft",
+    "datum": null,
+    "pruefer": null
+  },
   "dialoge": [
     {
       "id": "d1",
       "titel": "Zwei Personen lernen sich kennen",
       "zeilen": [
-        { "sprecher": "Marco", "it": "Ciao! Mi chiamo Marco. E tu?", "de": "Hallo! Ich heiße Marco. Und du?" },
-        { "sprecher": "Anna", "it": "Ciao, Marco! Mi chiamo Anna. Sono di Berlino.", "de": "Hallo, Marco! Ich heiße Anna. Ich komme aus Berlin." },
-        { "sprecher": "Marco", "it": "Piacere, Anna! Io sono di Roma.", "de": "Freut mich, Anna! Ich komme aus Rom." }
+        {
+          "sprecher": "Marco",
+          "it": "Ciao! Mi chiamo Marco. E tu?",
+          "de": "Hallo! Ich heiße Marco. Und du?"
+        },
+        {
+          "sprecher": "Anna",
+          "it": "Ciao, Marco! Mi chiamo Anna. Sono di Berlino.",
+          "de": "Hallo, Marco! Ich heiße Anna. Ich komme aus Berlin."
+        },
+        {
+          "sprecher": "Marco",
+          "it": "Piacere, Anna! Io sono di Roma.",
+          "de": "Freut mich, Anna! Ich komme aus Rom."
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "titel": "Zwei Erwachsene stellen sich vor (Sie)",
+      "zeilen": [
+        {
+          "sprecher": "Signora Bianchi",
+          "it": "Buongiorno! Come si chiama?",
+          "de": "Guten Tag! Wie heißen Sie?"
+        },
+        {
+          "sprecher": "Paolo",
+          "it": "Mi chiamo Paolo Verdi. E Lei?",
+          "de": "Ich heiße Paolo Verdi. Und Sie?"
+        },
+        {
+          "sprecher": "Signora Bianchi",
+          "it": "Mi chiamo Giulia Bianchi. Piacere!",
+          "de": "Ich heiße Giulia Bianchi. Freut mich!"
+        },
+        {
+          "sprecher": "Paolo",
+          "it": "Molto piacere!",
+          "de": "Sehr erfreut!"
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "titel": "Woher kommst du?",
+      "zeilen": [
+        {
+          "sprecher": "Luca",
+          "it": "Di dove sei?",
+          "de": "Woher kommst du?"
+        },
+        {
+          "sprecher": "Sara",
+          "it": "Sono di Napoli. E tu?",
+          "de": "Ich komme aus Neapel. Und du?"
+        },
+        {
+          "sprecher": "Luca",
+          "it": "Io sono di Milano. Sono italiano.",
+          "de": "Ich komme aus Mailand. Ich bin Italiener."
+        },
+        {
+          "sprecher": "Sara",
+          "it": "Io sono italiana.",
+          "de": "Ich bin Italienerin."
+        }
       ]
     }
   ],
@@ -30,42 +98,289 @@
       "id": "e3",
       "titel": "Aussprache",
       "kurz": "Ch vor e und i klingt wie k, zum Beispiel in chiamo. Das c in piacere klingt dagegen wie „tsch“. Doppelte Buchstaben wie das nn in Anna werden länger gesprochen."
+    },
+    {
+      "id": "e4",
+      "titel": "Wie heißt du?",
+      "kurz": "Unter Freunden fragt man Come ti chiami?, höflich fragt man Come si chiama? Die Antwort ist immer Mi chiamo + Name, und das Verb chiamarsi bedeutet „sich nennen“.",
+      "mehr": "So wie mi chiamo (ich heiße) heißt es ti chiami (du heißt) und si chiama (er/sie heißt, höflich auch Sie)."
+    },
+    {
+      "id": "e5",
+      "titel": "Woher kommst du?",
+      "kurz": "Di dove sei? heißt „Woher bist du?“ und man antwortet Sono di + Stadt. Für die Nationalität sagt ein Mann Sono italiano, eine Frau Sono italiana.",
+      "mehr": "Die Endung -o oder -a zeigt, ob eine Person männlich oder weiblich ist. Das gilt bei vielen Wörtern im Italienischen."
     }
   ],
   "aufgaben": [
     {
-      "id": "a1", "typ": "auswahl",
+      "id": "a1",
+      "typ": "auswahl",
       "frage": "Wie sagst du „Ich heiße Marco“?",
-      "optionen": ["Mi chiamo Marco", "Sei Marco", "Sono chiamo Marco"],
+      "optionen": [
+        "Mi chiamo Marco",
+        "Sei Marco",
+        "Sono chiamo Marco"
+      ],
       "richtig": 0
     },
     {
-      "id": "a2", "typ": "luecke",
+      "id": "a2",
+      "typ": "luecke",
       "satz": "Io ___ di Berlino.",
-      "erlaubt": ["sono"]
+      "erlaubt": [
+        "sono"
+      ]
     },
     {
-      "id": "a3", "typ": "luecke",
+      "id": "a3",
+      "typ": "luecke",
       "satz": "Tu ___ di Roma.",
-      "erlaubt": ["sei"]
+      "erlaubt": [
+        "sei"
+      ]
     },
     {
-      "id": "a4", "typ": "ordnen",
+      "id": "a4",
+      "typ": "ordnen",
       "de": "Ich heiße Anna.",
-      "woerter": ["chiamo", "Anna", "Mi"],
-      "erlaubt": ["Mi chiamo Anna"]
+      "woerter": [
+        "chiamo",
+        "Anna",
+        "Mi"
+      ],
+      "erlaubt": [
+        "Mi chiamo Anna"
+      ]
     },
     {
-      "id": "a5", "typ": "freitext",
+      "id": "a5",
+      "typ": "freitext",
       "frage": "Schreibe auf Italienisch: Ich komme aus Rom.",
-      "erlaubt": ["Sono di Roma", "Io sono di Roma"],
+      "erlaubt": [
+        "Sono di Roma",
+        "Io sono di Roma"
+      ],
       "muster": "Sono di Roma."
     },
     {
-      "id": "a6", "typ": "freitext",
+      "id": "a6",
+      "typ": "freitext",
       "frage": "Schreibe auf Italienisch: Ich heiße Luca.",
-      "erlaubt": ["Mi chiamo Luca", "Io mi chiamo Luca"],
+      "erlaubt": [
+        "Mi chiamo Luca",
+        "Io mi chiamo Luca"
+      ],
       "muster": "Mi chiamo Luca."
+    },
+    {
+      "id": "a7",
+      "typ": "fehlerjagd",
+      "frage": "In diesem Satz steckt ein Fehler. Schreibe ihn richtig auf.",
+      "satz": "Io sono chiamo Anna.",
+      "erlaubt": [
+        "Io mi chiamo Anna",
+        "Mi chiamo Anna"
+      ],
+      "erklaerung": "Mi chiamo heißt schon „ich heiße“. Das Wort sono darf nicht dazukommen."
+    },
+    {
+      "id": "a8",
+      "typ": "fehlerjagd",
+      "frage": "In diesem Satz steckt ein Fehler. Schreibe ihn richtig auf.",
+      "satz": "Sono da Roma.",
+      "erlaubt": [
+        "Sono di Roma",
+        "Io sono di Roma"
+      ],
+      "erklaerung": "Die Herkunft sagt man mit di: Sono di Roma, nicht mit da."
+    },
+    {
+      "id": "a9",
+      "typ": "gespraech",
+      "frage": "Was passt als Antwort?",
+      "kontext": [
+        {
+          "sprecher": "Anna",
+          "it": "Come ti chiami?",
+          "de": "Wie heißt du?"
+        }
+      ],
+      "luecke_sprecher": "Du",
+      "optionen": [
+        "Mi chiamo Luca.",
+        "Sono Roma.",
+        "Ti chiami Luca."
+      ],
+      "richtig": 0,
+      "erklaerung": "Auf Come ti chiami? antwortest du mit Mi chiamo ..."
+    },
+    {
+      "id": "a10",
+      "typ": "gespraech",
+      "frage": "Was passt als Antwort?",
+      "kontext": [
+        {
+          "sprecher": "Sara",
+          "it": "Di dove sei?",
+          "de": "Woher kommst du?"
+        }
+      ],
+      "luecke_sprecher": "Du",
+      "optionen": [
+        "Sono di Napoli.",
+        "Mi chiamo Napoli.",
+        "Ho Napoli."
+      ],
+      "richtig": 0,
+      "erklaerung": "Auf Di dove sei? antwortest du mit Sono di + Ort."
+    },
+    {
+      "id": "a11",
+      "typ": "auswahl",
+      "frage": "Wie fragst du einen Fremden höflich nach dem Namen?",
+      "optionen": [
+        "Come ti chiami?",
+        "Come si chiama?",
+        "Come sono?"
+      ],
+      "richtig": 1
+    },
+    {
+      "id": "a12",
+      "typ": "luecke",
+      "satz": "Lei ___ di Roma.",
+      "erlaubt": [
+        "è"
+      ]
+    },
+    {
+      "id": "a13",
+      "typ": "luecke",
+      "satz": "Di dove ___ tu?",
+      "erlaubt": [
+        "sei"
+      ]
+    },
+    {
+      "id": "a14",
+      "typ": "freitext",
+      "frage": "Schreibe auf Italienisch: Wie heißt du?",
+      "erlaubt": [
+        "Come ti chiami"
+      ],
+      "muster": "Come ti chiami?"
+    },
+    {
+      "id": "a15",
+      "typ": "freitext",
+      "frage": "Schreibe auf Italienisch (du bist eine Frau): Ich bin Italienerin.",
+      "erlaubt": [
+        "Sono italiana",
+        "Io sono italiana"
+      ],
+      "muster": "Sono italiana."
+    }
+  ],
+  "vokabeln": [
+    {
+      "it": "ciao",
+      "de": "hallo",
+      "beispiel_it": "Ciao, Marco!",
+      "beispiel_de": "Hallo, Marco!",
+      "alt_de": [
+        "tschüss"
+      ]
+    },
+    {
+      "it": "piacere",
+      "de": "freut mich",
+      "beispiel_it": "Piacere, Anna!",
+      "beispiel_de": "Freut mich, Anna!",
+      "alt_de": [
+        "sehr erfreut"
+      ]
+    },
+    {
+      "it": "il nome",
+      "de": "der Name",
+      "beispiel_it": "Il mio nome è Anna.",
+      "beispiel_de": "Mein Name ist Anna."
+    },
+    {
+      "it": "la città",
+      "de": "die Stadt",
+      "beispiel_it": "Roma è una città grande.",
+      "beispiel_de": "Rom ist eine große Stadt."
+    },
+    {
+      "it": "italiano",
+      "de": "Italiener",
+      "beispiel_it": "Marco è italiano.",
+      "beispiel_de": "Marco ist Italiener.",
+      "alt_de": [
+        "italienisch"
+      ]
+    },
+    {
+      "it": "tedesco",
+      "de": "Deutscher",
+      "beispiel_it": "Hans è tedesco.",
+      "beispiel_de": "Hans ist Deutscher.",
+      "alt_de": [
+        "deutsch"
+      ]
+    },
+    {
+      "it": "sì",
+      "de": "ja",
+      "beispiel_it": "Sì, sono Marco.",
+      "beispiel_de": "Ja, ich bin Marco."
+    },
+    {
+      "it": "no",
+      "de": "nein",
+      "beispiel_it": "No, sono di Milano.",
+      "beispiel_de": "Nein, ich komme aus Mailand."
+    },
+    {
+      "it": "e",
+      "de": "und",
+      "beispiel_it": "Io sono Anna e tu sei Marco.",
+      "beispiel_de": "Ich bin Anna und du bist Marco."
+    },
+    {
+      "it": "di",
+      "de": "aus",
+      "beispiel_it": "Sono di Napoli.",
+      "beispiel_de": "Ich komme aus Neapel.",
+      "alt_de": [
+        "von"
+      ]
+    },
+    {
+      "it": "io",
+      "de": "ich",
+      "beispiel_it": "Io mi chiamo Luca.",
+      "beispiel_de": "Ich heiße Luca."
+    },
+    {
+      "it": "tu",
+      "de": "du",
+      "beispiel_it": "E tu?",
+      "beispiel_de": "Und du?"
+    },
+    {
+      "it": "lui",
+      "de": "er",
+      "beispiel_it": "Lui è di Roma.",
+      "beispiel_de": "Er kommt aus Rom."
+    },
+    {
+      "it": "lei",
+      "de": "sie",
+      "beispiel_it": "Lei è di Napoli.",
+      "beispiel_de": "Sie kommt aus Neapel."
     }
   ]
 }

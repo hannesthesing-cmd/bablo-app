@@ -28,6 +28,53 @@
           "de": "Ich bin achtzehn Jahre alt."
         }
       ]
+    },
+    {
+      "id": "d2",
+      "titel": "Wie alt sind Sie?",
+      "zeilen": [
+        {
+          "sprecher": "Signora",
+          "it": "Quanti anni ha, signor Verdi?",
+          "de": "Wie alt sind Sie, Herr Verdi?"
+        },
+        {
+          "sprecher": "Signor Verdi",
+          "it": "Ho cinquanta anni. E Lei?",
+          "de": "Ich bin fünfzig Jahre alt. Und Sie?"
+        },
+        {
+          "sprecher": "Signora",
+          "it": "Io ho quaranta anni.",
+          "de": "Ich bin vierzig Jahre alt."
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "titel": "Geburtstag",
+      "zeilen": [
+        {
+          "sprecher": "Anna",
+          "it": "Oggi è il mio compleanno!",
+          "de": "Heute ist mein Geburtstag!"
+        },
+        {
+          "sprecher": "Marco",
+          "it": "Auguri! Quanti anni hai?",
+          "de": "Alles Gute! Wie alt wirst du?"
+        },
+        {
+          "sprecher": "Anna",
+          "it": "Ho venti anni.",
+          "de": "Ich bin zwanzig."
+        },
+        {
+          "sprecher": "Marco",
+          "it": "Tanti auguri, Anna!",
+          "de": "Herzlichen Glückwunsch, Anna!"
+        }
+      ]
     }
   ],
   "erklaerungen": [
@@ -46,6 +93,17 @@
       "id": "e3",
       "titel": "Die Zahlen 11 bis 20",
       "kurz": "11 undici, 12 dodici, 13 tredici, 14 quattordici, 15 quindici, 16 sedici, 17 diciassette, 18 diciotto, 19 diciannove, 20 venti. Bei 11 bis 16 endet die Zahl auf -dici."
+    },
+    {
+      "id": "e4",
+      "titel": "Die Zehner",
+      "kurz": "20 venti, 30 trenta, 40 quaranta, 50 cinquanta, 60 sessanta, 70 settanta, 80 ottanta, 90 novanta, 100 cento. Die Zehner von 30 bis 90 enden auf -anta."
+    },
+    {
+      "id": "e5",
+      "titel": "Das Verb avere",
+      "kurz": "Avere heißt „haben“: io ho, tu hai, lui/lei ha. Höflich fragt man Quanti anni ha, und man antwortet Ho cinquanta anni. Das h wird nie gesprochen.",
+      "mehr": "Dass ho und o gleich klingen, zeigt nur die Schreibung. Das Wort o heißt „oder“, ho heißt „ich habe“."
     }
   ],
   "aufgaben": [
@@ -118,6 +176,220 @@
         "Io ho diciotto anni"
       ],
       "muster": "Ho diciotto anni."
+    },
+    {
+      "id": "a8",
+      "typ": "fehlerjagd",
+      "frage": "In diesem Satz steckt ein Fehler. Schreibe ihn richtig auf.",
+      "satz": "Io sono venti anni.",
+      "erlaubt": [
+        "Io ho venti anni",
+        "Ho venti anni"
+      ],
+      "erklaerung": "Das Alter sagt man mit avere (haben): Ho venti anni."
+    },
+    {
+      "id": "a9",
+      "typ": "fehlerjagd",
+      "frage": "In diesem Satz steckt ein Fehler. Schreibe ihn richtig auf.",
+      "satz": "Tu ha diciotto anni.",
+      "erlaubt": [
+        "Tu hai diciotto anni",
+        "Hai diciotto anni"
+      ],
+      "erklaerung": "Zu tu gehört hai. Ha gehört zu lui und lei."
+    },
+    {
+      "id": "a10",
+      "typ": "gespraech",
+      "frage": "Was passt als Antwort?",
+      "kontext": [
+        {
+          "sprecher": "Marco",
+          "it": "Quanti anni hai?",
+          "de": "Wie alt bist du?"
+        }
+      ],
+      "luecke_sprecher": "Du",
+      "optionen": [
+        "Ho venti anni.",
+        "Sono venti anni.",
+        "Hai venti anni."
+      ],
+      "richtig": 0,
+      "erklaerung": "Auf Quanti anni hai? antwortest du mit Ho ... anni."
+    },
+    {
+      "id": "a11",
+      "typ": "gespraech",
+      "frage": "Was passt als Antwort?",
+      "kontext": [
+        {
+          "sprecher": "Signora",
+          "it": "Quanti anni ha, signor Verdi?",
+          "de": "Wie alt sind Sie, Herr Verdi?"
+        }
+      ],
+      "luecke_sprecher": "Du",
+      "optionen": [
+        "Ho cinquanta anni.",
+        "Hai cinquanta anni.",
+        "Ha cinquanta anni."
+      ],
+      "richtig": 0,
+      "erklaerung": "Herr Verdi spricht von sich selbst, also io ho: Ho cinquanta anni."
+    },
+    {
+      "id": "a12",
+      "typ": "auswahl",
+      "frage": "Was bedeutet „quindici“?",
+      "optionen": [
+        "5",
+        "15",
+        "50"
+      ],
+      "richtig": 1
+    },
+    {
+      "id": "a13",
+      "typ": "auswahl",
+      "frage": "Welche Zahl ist 40?",
+      "optionen": [
+        "quattordici",
+        "quaranta",
+        "quattro"
+      ],
+      "richtig": 1
+    },
+    {
+      "id": "a14",
+      "typ": "luecke",
+      "satz": "Lui ___ trenta anni.",
+      "erlaubt": [
+        "ha"
+      ]
+    },
+    {
+      "id": "a15",
+      "typ": "freitext",
+      "frage": "Schreibe die Zahl 16 auf Italienisch.",
+      "erlaubt": [
+        "sedici"
+      ],
+      "muster": "sedici"
+    },
+    {
+      "id": "a16",
+      "typ": "freitext",
+      "frage": "Schreibe auf Italienisch: Wie alt bist du?",
+      "erlaubt": [
+        "Quanti anni hai"
+      ],
+      "muster": "Quanti anni hai?"
+    }
+  ],
+  "vokabeln": [
+    {
+      "it": "il compleanno",
+      "de": "der Geburtstag",
+      "beispiel_it": "Oggi è il mio compleanno!",
+      "beispiel_de": "Heute ist mein Geburtstag!"
+    },
+    {
+      "it": "gli auguri",
+      "de": "die Glückwünsche",
+      "beispiel_it": "Tanti auguri, Anna!",
+      "beispiel_de": "Herzlichen Glückwunsch, Anna!"
+    },
+    {
+      "it": "oggi",
+      "de": "heute",
+      "beispiel_it": "Oggi è il mio compleanno.",
+      "beispiel_de": "Heute ist mein Geburtstag."
+    },
+    {
+      "it": "domani",
+      "de": "morgen",
+      "beispiel_it": "Domani è sabato.",
+      "beispiel_de": "Morgen ist Samstag."
+    },
+    {
+      "it": "quanti",
+      "de": "wie viele",
+      "beispiel_it": "Quanti anni hai?",
+      "beispiel_de": "Wie alt bist du?"
+    },
+    {
+      "it": "l'anno",
+      "de": "das Jahr",
+      "beispiel_it": "Ho venti anni.",
+      "beispiel_de": "Ich bin zwanzig Jahre alt."
+    },
+    {
+      "it": "avere",
+      "de": "haben",
+      "beispiel_it": "Io ho venti anni.",
+      "beispiel_de": "Ich bin zwanzig Jahre alt."
+    },
+    {
+      "it": "il numero",
+      "de": "die Zahl",
+      "beispiel_it": "Il tre è un numero.",
+      "beispiel_de": "Die Drei ist eine Zahl.",
+      "alt_de": [
+        "die Nummer"
+      ]
+    },
+    {
+      "it": "sei",
+      "de": "sechs",
+      "beispiel_it": "Ho sei anni.",
+      "beispiel_de": "Ich bin sechs Jahre alt.",
+      "alt_de": [
+        "du bist"
+      ]
+    },
+    {
+      "it": "dieci",
+      "de": "zehn",
+      "beispiel_it": "Ho dieci anni.",
+      "beispiel_de": "Ich bin zehn Jahre alt."
+    },
+    {
+      "it": "dodici",
+      "de": "zwölf",
+      "beispiel_it": "Ho dodici anni.",
+      "beispiel_de": "Ich bin zwölf Jahre alt."
+    },
+    {
+      "it": "quindici",
+      "de": "fünfzehn",
+      "beispiel_it": "Ho quindici anni.",
+      "beispiel_de": "Ich bin fünfzehn Jahre alt."
+    },
+    {
+      "it": "venti",
+      "de": "zwanzig",
+      "beispiel_it": "Ho venti anni.",
+      "beispiel_de": "Ich bin zwanzig Jahre alt."
+    },
+    {
+      "it": "trenta",
+      "de": "dreißig",
+      "beispiel_it": "Ho trenta anni.",
+      "beispiel_de": "Ich bin dreißig Jahre alt."
+    },
+    {
+      "it": "cinquanta",
+      "de": "fünfzig",
+      "beispiel_it": "Ho cinquanta anni.",
+      "beispiel_de": "Ich bin fünfzig Jahre alt."
+    },
+    {
+      "it": "cento",
+      "de": "hundert",
+      "beispiel_it": "Ho cento anni.",
+      "beispiel_de": "Ich bin hundert Jahre alt."
     }
   ]
 }
