@@ -1,0 +1,35 @@
+# CLAUDE.md – bablo-app
+
+## Zweck
+bablo-app ist ein Projekt, das später als App auf dem Handy laufen soll, geplant als Web-App (PWA). [unklar] Wofür die App genau da ist, steht noch nicht fest; siehe Leitsatz in STEUERUNG.md.
+
+## Aufbau
+- `CLAUDE.md` – diese Regeln für Claude.
+- `STEUERUNG.md` – Leitsatz, Ziel, Stand, nächster Schritt, letzte Übergabe.
+- `plaene/ideen.md` – Ideen mit Datum und Bewertung (passt / passt nicht / später).
+- `plaene/entscheidungen.md` – Entscheidungen mit Datum und Begründung, neueste oben.
+- `plaene/archiv-steuerung.md` – Erledigtes aus STEUERUNG.md, wörtlich verschoben.
+- `pruefen/` – Tests.
+- `test/` – nur selbst erfundene Testdaten, keine echten Daten.
+- `.claude/skills/uebergabe/` – Skill zum sauberen Sitzungsabschluss.
+- `.claude/skills/stuhlkreis/` – Skill für die Bewertung aus mehreren Rollen.
+
+## Start
+[unklar] Es gibt noch keinen Code, also noch keinen Start. Wird ergänzt, sobald es etwas Lauffähiges gibt.
+
+## Grenzen
+- Das Repo ist öffentlich: keine privaten Daten, keine Zugangsdaten, keine echten Personen- oder Firmendaten, auch nicht kurz oder zum späteren Löschen (der Verlauf bleibt sichtbar).
+- Testdaten sind immer selbst erfunden.
+- [unklar] Weitere Grenzen folgen mit dem Leitsatz.
+
+## Steuerung
+Lies zu Beginn jeder Sitzung STEUERUNG.md und nenne mir Leitsatz und nächsten Schritt. Prüfe vor jeder Aufgabe, ob sie zum Leitsatz passt. Ideen, die ich zwischendurch nenne, sind keine Aufträge: in plaene/ideen.md festhalten, ehrlich bewerten, nicht sofort bauen. Entscheidungen stehen in plaene/entscheidungen.md, vor jeder Planung lesen.
+
+## Planmodus
+Eine neue Funktion, die mehr als eine Datei betrifft, beginnt im Planmodus: lesen, fragen, Plan mit höchstens fünf Schritten, nichts ändern bis zu meinem Okay.
+
+## Übergabe
+Bei „Übergabe“ nutzt du den Skill uebergabe. Schlag sie von dir aus vor, wenn eine Änderung fertig und gepusht ist oder der Verlauf lang wird.
+
+## Arbeitsregeln
+Ich bin Anfänger, erklär nach jeder Aufgabe in einfachen Worten, was du geändert hast und warum. Lies vor jeder Änderung die betroffenen Dateien. Keine Sicherungskopien, Git speichert alles. Zugangsdaten nie in den Code. Gibt es Tests, laufen sie vor jedem Commit; schlägt einer fehl, wird nicht committet. Jede Aufgabe ist ein Commit mit deutscher Nachricht.
