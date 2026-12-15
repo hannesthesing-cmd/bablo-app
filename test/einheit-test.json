@@ -1,0 +1,18 @@
+{
+  "id": "test",
+  "titel": "Testeinheit (erfunden)",
+  "niveau": "A1",
+  "status": { "pruefung": "ungeprueft", "datum": null, "pruefer": null },
+  "dialoge": [
+    { "id": "t-d1", "zeilen": [{ "sprecher": "A", "it": "Ciao!", "de": "Hallo!" }] },
+    { "id": "t-d2", "status": { "pruefung": "geprueft", "datum": "01.01.2000", "pruefer": "Testquelle" }, "zeilen": [{ "sprecher": "B", "it": "Ciao!", "de": "Hallo!" }] }
+  ],
+  "erklaerungen": [
+    { "id": "t-e1", "kurz": "Eine Testerklärung." }
+  ],
+  "aufgaben": [
+    { "id": "t-a1", "typ": "freitext", "frage": "Test", "erlaubt": ["Mi chiamo Anna", "Io mi chiamo Anna"], "muster": "Mi chiamo Anna." },
+    { "id": "t-a2", "typ": "freitext", "frage": "Test mit Akzent", "erlaubt": ["Lei è di Roma"], "muster": "Lei è di Roma.",
+      "status": { "pruefung": "geprueft", "datum": "01.01.2000", "pruefer": "Testquelle" } }
+  ]
+}
