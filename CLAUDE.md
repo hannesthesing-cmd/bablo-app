@@ -1,7 +1,7 @@
 # CLAUDE.md – bablo-app
 
 ## Zweck
-bablo-app ist ein Projekt, das später als App auf dem Handy laufen soll, geplant als Web-App (PWA). [unklar] Wofür die App genau da ist, steht noch nicht fest; siehe Leitsatz in STEUERUNG.md.
+bablo-app ist eine App zum Italienischlernen für Deutschsprachige. Sie soll Aufbau und Verständnis der Sprache vermitteln, nicht nur Wörter, sodass man sie am Ende versteht, spricht und schreibt. Zuerst als Web-App (PWA), später auf dem Handy.
 
 ## Aufbau
 - `CLAUDE.md` – diese Regeln für Claude.
@@ -20,7 +20,8 @@ bablo-app ist ein Projekt, das später als App auf dem Handy laufen soll, geplan
 ## Grenzen
 - Das Repo ist öffentlich: keine privaten Daten, keine Zugangsdaten, keine echten Personen- oder Firmendaten, auch nicht kurz oder zum späteren Löschen (der Verlauf bleibt sichtbar).
 - Testdaten sind immer selbst erfunden.
-- [unklar] Weitere Grenzen folgen mit dem Leitsatz.
+- Keine Sprachbewertung durch die App (Nachsprechen ist frei).
+- Nur Italienisch, bis es trägt. Keine Inhalte erfinden, deren Richtigkeit nicht belegt ist.
 
 ## Steuerung
 Lies zu Beginn jeder Sitzung STEUERUNG.md und nenne mir Leitsatz und nächsten Schritt. Prüfe vor jeder Aufgabe, ob sie zum Leitsatz passt. Ideen, die ich zwischendurch nenne, sind keine Aufträge: in plaene/ideen.md festhalten, ehrlich bewerten, nicht sofort bauen. Entscheidungen stehen in plaene/entscheidungen.md, vor jeder Planung lesen.
