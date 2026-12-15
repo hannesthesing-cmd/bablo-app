@@ -20,7 +20,7 @@ bablo-app ist eine App zum Italienischlernen für Deutschsprachige. Sie soll Auf
 ## Grenzen
 - Das Repo ist öffentlich: keine privaten Daten, keine Zugangsdaten, keine echten Personen- oder Firmendaten, auch nicht kurz oder zum späteren Löschen (der Verlauf bleibt sichtbar).
 - Testdaten sind immer selbst erfunden.
-- Keine Sprachbewertung durch die App (Nachsprechen ist frei).
+- Keine Bewertung des Sprechens durch die App (Nachsprechen ist frei).
 - Nur Italienisch, bis es trägt. Keine Inhalte erfinden, deren Richtigkeit nicht belegt ist.
 
 ## Steuerung

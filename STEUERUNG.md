@@ -13,7 +13,7 @@ bablo-app bringt Lernenden Italienisch so bei, dass sie die Sprache wirklich ver
 ## Nicht-Ziele
 - Keine zusammenhanglosen Beispielsätze und keine Wortlisten ohne Erklärung, warum ein Satz so gebaut ist.
 - Keine Spielereien ohne Lernwert wie Serien, Punkte und Ranglisten als Selbstzweck.
-- Keine Sprachbewertung durch die App.
+- Keine Bewertung des Sprechens durch die App.
 - Keine weiteren Sprachen, bevor Italienisch trägt.
 
 ## Stand (15.12.2026)
