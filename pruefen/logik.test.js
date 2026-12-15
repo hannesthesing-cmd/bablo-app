@@ -5,7 +5,9 @@ const path = require('node:path');
 const L = require('../logik.js');
 
 const einheit = JSON.parse(fs.readFileSync(path.join(__dirname, '../test/einheit-test.json'), 'utf8'));
-const echt = JSON.parse(fs.readFileSync(path.join(__dirname, '../inhalt/einheit-01.json'), 'utf8'));
+const dateien = fs.readdirSync(path.join(__dirname, '../inhalt')).filter((f) => /^einheit-\d+\.json$/.test(f));
+const alle = dateien.map((f) => JSON.parse(fs.readFileSync(path.join(__dirname, '../inhalt', f), 'utf8')));
+const echt = alle[0];
 
 test('normalisiere ignoriert Groß/Klein, Satzzeichen und Leerzeichen', () => {
   assert.strictEqual(L.normalisiere('  Mi   CHIAMO, Anna! '), 'mi chiamo anna');
@@ -50,21 +52,35 @@ test('Entwurfsmodus zeigt alles', () => {
   assert.strictEqual(f.aufgaben.length, 2);
 });
 
-test('echte Einheit 1 ist ungeprüft und deshalb nicht veröffentlichbar', () => {
-  const f = L.filtereEinheit(echt, 'veroeffentlicht');
-  assert.strictEqual(f.dialoge.length + f.erklaerungen.length + f.aufgaben.length, 0);
+test('ungeprüfte Einheiten sind nicht veröffentlichbar', () => {
+  for (const e of alle) {
+    if (e.status.pruefung === 'geprueft') continue;
+    const f = L.filtereEinheit(e, 'veroeffentlicht');
+    assert.strictEqual(f.dialoge.length + f.erklaerungen.length + f.aufgaben.length, 0, e.id);
+  }
+});
+
+test('alle Einheiten sind in config.js eingetragen', () => {
+  const cfg = fs.readFileSync(path.join(__dirname, '../config.js'), 'utf8');
+  for (const f of dateien) assert.ok(cfg.includes('inhalt/' + f), f);
 });
 
 test('Erklärungen haben höchstens drei Sätze', () => {
-  for (const e of echt.erklaerungen) {
+  for (const u of alle) for (const e of u.erklaerungen) {
     const saetze = e.kurz.split(/[.!?]+(?:\s|$)/).filter((s) => s.trim()).length;
-    assert.ok(saetze <= 3, e.id + ' hat ' + saetze + ' Sätze');
+    assert.ok(saetze <= 3, u.id + '/' + e.id + ' hat ' + saetze + ' Sätze');
   }
 });
 
 test('Aufgaben haben alle nötigen Felder', () => {
-  for (const a of echt.aufgaben) {
-    if (a.typ === 'auswahl') assert.ok(a.optionen && a.optionen[a.richtig] !== undefined, a.id);
-    else assert.ok(Array.isArray(a.erlaubt) && a.erlaubt.length > 0, a.id);
+  for (const u of alle) for (const a of u.aufgaben) {
+    const wo = u.id + '/' + a.id;
+    if (a.typ === 'auswahl') assert.ok(a.optionen && a.optionen[a.richtig] !== undefined, wo);
+    else assert.ok(Array.isArray(a.erlaubt) && a.erlaubt.length > 0, wo);
+    if (a.typ === 'luecke') assert.ok(a.satz.includes('___'), wo);
+    if (a.typ === 'ordnen') {
+      const sortiert = (x) => x.join(' ').split(' ').sort().join(' ');
+      for (const l of a.erlaubt) assert.strictEqual(sortiert(a.woerter), sortiert([l]), wo + ' Bausteine passen nicht zur Lösung');
+    }
   }
 });

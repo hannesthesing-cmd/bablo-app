@@ -2,6 +2,7 @@
 
 Neueste oben, je mit Datum und Begründung.
 
+- 15.12.2026 – Der Besitzer gibt freie Hand, die App weiter auszubauen. Claude baut Einheitenübersicht, Fortschritt (nur im eigenen Browser) und die Einheiten 2 bis 4 als Entwurf. Begründung: So lässt sich das Grundkonzept an mehreren Einheiten prüfen. Einschränkung: Nichts davon gilt als „geprüft“, bevor ein Muttersprachler es gelesen hat; `config.js` bleibt bis dahin im Modus „entwurf“.
 - 15.12.2026 – Es wird zuerst ein Grundkonzept an den ersten 1 bis 2 Einheiten entwickelt, danach auf weitere Einheiten und Stufen übertragen. Begründung: Wenn die Methode nicht trägt, soll nur wenig umgebaut werden müssen. Der Umfang der fertigen App ist nach oben offen.
 - 15.12.2026 – Freitext ist von Anfang an möglich, damit man das Schreiben übt. Die App prüft ihn mit erlaubten Antworten (siehe unten), nicht mit einer KI. Begründung: Der Besitzer will Schreiben von Beginn an lernen. Hinweis: Frei erfundene Sätze kann die App nicht sicher bewerten, dort gibt es nur eine Musterlösung zum Selbstvergleich. (Der Stuhlkreis hatte „kein Freitext am Anfang“ empfohlen; diese Entscheidung weicht bewusst davon ab.)
 - 15.12.2026 – Jeder Lerninhalt trägt den Vermerk „geprüft“ oder „ungeprüft“ (mit Datum und Prüfer). Nur geprüfte Inhalte kommen in die veröffentlichte App. Begründung: Die Sprachausgabe liest Fehler überzeugend vor, deshalb dürfen keine ungeprüften Inhalte bei den Lernenden landen.

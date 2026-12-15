@@ -30,3 +30,8 @@ input[type=text] { width:100%; min-height:48px; padding:8px 12px; font:inherit; 
 .rueckmeldung.info { background:#eef2f7; color:#1f2937; }
 .rueckmeldung.falsch { background:#fbe6e6; color:var(--schlecht); }
 .leise { color:#555; font-size:15px; }
+
+.kopfzeile { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+button.einheit { display:flex; flex-direction:column; align-items:flex-start; gap:2px; width:100%; margin:10px 0; padding:14px 16px; text-align:left; }
+button.einheit.fertig { border-color:var(--gut); background:#e9f5ef; }
+button.einheit:disabled { background:#eee; border-color:var(--rand); color:#666; }

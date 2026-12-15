@@ -1,0 +1,123 @@
+{
+  "id": "einheit-03",
+  "titel": "Zahlen und Alter",
+  "niveau": "A1",
+  "status": {
+    "pruefung": "ungeprueft",
+    "datum": null,
+    "pruefer": null
+  },
+  "dialoge": [
+    {
+      "id": "d1",
+      "titel": "Wie alt bist du?",
+      "zeilen": [
+        {
+          "sprecher": "Anna",
+          "it": "Quanti anni hai, Marco?",
+          "de": "Wie alt bist du, Marco?"
+        },
+        {
+          "sprecher": "Marco",
+          "it": "Ho venti anni. E tu?",
+          "de": "Ich bin zwanzig Jahre alt. Und du?"
+        },
+        {
+          "sprecher": "Anna",
+          "it": "Io ho diciotto anni.",
+          "de": "Ich bin achtzehn Jahre alt."
+        }
+      ]
+    }
+  ],
+  "erklaerungen": [
+    {
+      "id": "e1",
+      "titel": "Das Alter: „haben“ statt „sein“",
+      "kurz": "Im Italienischen sagt man nicht „ich bin 20“, sondern „ich habe 20 Jahre“: Ho venti anni. Das Verb heißt avere (haben): io ho, tu hai, lui/lei ha. Das h wird nicht gesprochen."
+    },
+    {
+      "id": "e2",
+      "titel": "Die Zahlen 1 bis 10",
+      "kurz": "1 uno, 2 due, 3 tre, 4 quattro, 5 cinque, 6 sei, 7 sette, 8 otto, 9 nove, 10 dieci. Achtung: sei heißt „du bist“ und auch „sechs“. Den Unterschied zeigt der Satz.",
+      "mehr": "Tu sei di Roma heißt „du bist aus Rom“. Ho sei anni heißt „ich bin sechs Jahre alt“."
+    },
+    {
+      "id": "e3",
+      "titel": "Die Zahlen 11 bis 20",
+      "kurz": "11 undici, 12 dodici, 13 tredici, 14 quattordici, 15 quindici, 16 sedici, 17 diciassette, 18 diciotto, 19 diciannove, 20 venti. Bei 11 bis 16 endet die Zahl auf -dici."
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a1",
+      "typ": "auswahl",
+      "frage": "Wie sagst du „Ich bin 20 Jahre alt“?",
+      "optionen": [
+        "Sono venti anni",
+        "Ho venti anni",
+        "Sei venti anni"
+      ],
+      "richtig": 1
+    },
+    {
+      "id": "a2",
+      "typ": "auswahl",
+      "frage": "Was bedeutet „otto“?",
+      "optionen": [
+        "6",
+        "8",
+        "10"
+      ],
+      "richtig": 1
+    },
+    {
+      "id": "a3",
+      "typ": "luecke",
+      "satz": "Io ___ diciotto anni.",
+      "erlaubt": [
+        "ho"
+      ]
+    },
+    {
+      "id": "a4",
+      "typ": "luecke",
+      "satz": "Tu ___ venti anni.",
+      "erlaubt": [
+        "hai"
+      ]
+    },
+    {
+      "id": "a5",
+      "typ": "ordnen",
+      "de": "Wie alt bist du?",
+      "woerter": [
+        "anni",
+        "hai",
+        "Quanti"
+      ],
+      "erlaubt": [
+        "Quanti anni hai"
+      ]
+    },
+    {
+      "id": "a6",
+      "typ": "freitext",
+      "frage": "Schreibe die Zahl 12 auf Italienisch.",
+      "erlaubt": [
+        "dodici"
+      ],
+      "muster": "dodici"
+    },
+    {
+      "id": "a7",
+      "typ": "freitext",
+      "frage": "Schreibe auf Italienisch: Ich bin 18 Jahre alt.",
+      "erlaubt": [
+        "Ho diciotto anni",
+        "Io ho diciotto anni"
+      ],
+      "muster": "Ho diciotto anni."
+    }
+  ]
+}

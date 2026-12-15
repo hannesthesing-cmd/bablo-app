@@ -3,7 +3,7 @@
 Alle Inhalte in `inhalt/` haben einen Prüfvermerk (`ungeprueft` oder `geprueft`). Nur `geprueft` kommt in die veröffentlichte App.
 
 ## Stand
-- einheit-01 (Sich vorstellen): **ungeprüft**, nur Entwurf (15.12.2026, von Claude geschrieben, nicht von einem Muttersprachler geprüft).
+- einheit-01 (Sich vorstellen), einheit-02 (Begrüßen und höflich sein), einheit-03 (Zahlen und Alter), einheit-04 (Im Café): alle **ungeprüft**, nur Entwurf (15.12.2026, von Claude geschrieben, nicht von einem Muttersprachler geprüft).
 
 ## Prüfwege (kostenlos zuerst)
 1. Sprachtausch-App (z. B. Tandem, HelloTalk): einzelne Sätze von Muttersprachlern gegenlesen lassen.

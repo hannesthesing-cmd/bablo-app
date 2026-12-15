@@ -1,0 +1,131 @@
+{
+  "id": "einheit-04",
+  "titel": "Im Café",
+  "niveau": "A1",
+  "status": {
+    "pruefung": "ungeprueft",
+    "datum": null,
+    "pruefer": null
+  },
+  "dialoge": [
+    {
+      "id": "d1",
+      "titel": "Einen Kaffee bestellen",
+      "zeilen": [
+        {
+          "sprecher": "Cameriere",
+          "it": "Buongiorno! Cosa prende?",
+          "de": "Guten Tag! Was nehmen Sie?"
+        },
+        {
+          "sprecher": "Anna",
+          "it": "Vorrei un caffè, per favore.",
+          "de": "Ich hätte gern einen Kaffee, bitte."
+        },
+        {
+          "sprecher": "Cameriere",
+          "it": "Ecco il caffè.",
+          "de": "Hier ist der Kaffee."
+        },
+        {
+          "sprecher": "Anna",
+          "it": "Grazie!",
+          "de": "Danke!"
+        },
+        {
+          "sprecher": "Cameriere",
+          "it": "Prego!",
+          "de": "Gern geschehen!"
+        }
+      ]
+    }
+  ],
+  "erklaerungen": [
+    {
+      "id": "e1",
+      "titel": "Vorrei: höflich bestellen",
+      "kurz": "Vorrei heißt „ich hätte gern“ und ist die höfliche Art zu bestellen. Danach folgt direkt, was man möchte. Mit per favore wird es noch freundlicher."
+    },
+    {
+      "id": "e2",
+      "titel": "Jedes Wort hat ein Geschlecht",
+      "kurz": "Italienische Nomen sind männlich (un caffè, il caffè) oder weiblich (una pizza, la pizza). Un und una heißen „ein/eine“, il und la heißen „der/die“.",
+      "mehr": "Die meisten Wörter auf -o sind männlich und die meisten auf -a weiblich. Es gibt aber Ausnahmen, deshalb lernt man das Nomen am besten mit seinem Artikel."
+    },
+    {
+      "id": "e3",
+      "titel": "Aussprache",
+      "kurz": "Bei caffè liegt die Betonung auf dem è am Ende, der Akzent zeigt das. Das doppelte f wird länger gesprochen. Auch pizza hat einen langen z-Laut, der wie ts klingt."
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a1",
+      "typ": "auswahl",
+      "frage": "Wie bestellst du höflich einen Kaffee?",
+      "optionen": [
+        "Vorrei un caffè, per favore",
+        "Io caffè",
+        "Sono un caffè"
+      ],
+      "richtig": 0
+    },
+    {
+      "id": "a2",
+      "typ": "luecke",
+      "satz": "Vorrei ___ caffè.",
+      "erlaubt": [
+        "un"
+      ]
+    },
+    {
+      "id": "a3",
+      "typ": "luecke",
+      "satz": "Vorrei ___ pizza.",
+      "erlaubt": [
+        "una"
+      ]
+    },
+    {
+      "id": "a4",
+      "typ": "luecke",
+      "satz": "Ecco ___ caffè.",
+      "erlaubt": [
+        "il"
+      ]
+    },
+    {
+      "id": "a5",
+      "typ": "ordnen",
+      "de": "Ich hätte gern einen Kaffee.",
+      "woerter": [
+        "caffè",
+        "Vorrei",
+        "un"
+      ],
+      "erlaubt": [
+        "Vorrei un caffè"
+      ]
+    },
+    {
+      "id": "a6",
+      "typ": "freitext",
+      "frage": "Schreibe auf Italienisch: Ich hätte gern eine Pizza, bitte.",
+      "erlaubt": [
+        "Vorrei una pizza, per favore",
+        "Vorrei una pizza per favore",
+        "Per favore, vorrei una pizza"
+      ],
+      "muster": "Vorrei una pizza, per favore."
+    },
+    {
+      "id": "a7",
+      "typ": "freitext",
+      "frage": "Schreibe auf Italienisch: Danke!",
+      "erlaubt": [
+        "Grazie"
+      ],
+      "muster": "Grazie!"
+    }
+  ]
+}

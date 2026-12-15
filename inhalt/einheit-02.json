@@ -1,0 +1,144 @@
+{
+  "id": "einheit-02",
+  "titel": "Begrüßen und höflich sein",
+  "niveau": "A1",
+  "status": {
+    "pruefung": "ungeprueft",
+    "datum": null,
+    "pruefer": null
+  },
+  "dialoge": [
+    {
+      "id": "d1",
+      "titel": "Unter Freunden (du)",
+      "zeilen": [
+        {
+          "sprecher": "Anna",
+          "it": "Ciao, Marco! Come stai?",
+          "de": "Hallo, Marco! Wie geht es dir?"
+        },
+        {
+          "sprecher": "Marco",
+          "it": "Sto bene, grazie. E tu?",
+          "de": "Mir geht es gut, danke. Und dir?"
+        },
+        {
+          "sprecher": "Anna",
+          "it": "Bene, grazie! Ciao, a presto!",
+          "de": "Gut, danke! Tschüss, bis bald!"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "titel": "Beim Bäcker (Sie)",
+      "zeilen": [
+        {
+          "sprecher": "Signora Rossi",
+          "it": "Buongiorno! Come sta?",
+          "de": "Guten Tag! Wie geht es Ihnen?"
+        },
+        {
+          "sprecher": "Luca",
+          "it": "Bene, grazie. E Lei?",
+          "de": "Gut, danke. Und Ihnen?"
+        },
+        {
+          "sprecher": "Signora Rossi",
+          "it": "Molto bene. Arrivederci!",
+          "de": "Sehr gut. Auf Wiedersehen!"
+        }
+      ]
+    }
+  ],
+  "erklaerungen": [
+    {
+      "id": "e1",
+      "titel": "Du und Sie",
+      "kurz": "Unter Freunden sagt man tu: Come stai? Mit Fremden oder Älteren sagt man Lei: Come sta? Das große L zeigt, dass es die höfliche Form ist.",
+      "mehr": "Lei bedeutet eigentlich „sie“, wird aber höflich für ein einzelnes Gegenüber benutzt. Die Verbform ist dann dieselbe wie bei „er/sie“."
+    },
+    {
+      "id": "e2",
+      "titel": "Tageszeiten",
+      "kurz": "Buongiorno sagt man am Morgen und Tag, buonasera am Abend. Ciao sagt man nur unter Bekannten, sowohl zur Begrüßung als auch zum Abschied. Arrivederci ist das höfliche „Auf Wiedersehen“."
+    },
+    {
+      "id": "e3",
+      "titel": "Danke und bitte",
+      "kurz": "Grazie heißt „danke“, prego heißt „bitte“ oder „gern geschehen“. Per favore heißt „bitte“, wenn man etwas erbittet. Das z in grazie wird wie ts gesprochen."
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a1",
+      "typ": "auswahl",
+      "frage": "Du triffst deine Nachbarin, eine ältere Frau. Wie fragst du höflich, wie es ihr geht?",
+      "optionen": [
+        "Come stai?",
+        "Come sta?",
+        "Come sto?"
+      ],
+      "richtig": 1
+    },
+    {
+      "id": "a2",
+      "typ": "auswahl",
+      "frage": "Was sagst du am Abend zur Begrüßung?",
+      "optionen": [
+        "Buongiorno",
+        "Buonasera",
+        "Arrivederci"
+      ],
+      "richtig": 1
+    },
+    {
+      "id": "a3",
+      "typ": "luecke",
+      "satz": "Ciao Anna! Come ___?",
+      "erlaubt": [
+        "stai"
+      ]
+    },
+    {
+      "id": "a4",
+      "typ": "luecke",
+      "satz": "Sto bene, ___!",
+      "erlaubt": [
+        "grazie"
+      ]
+    },
+    {
+      "id": "a5",
+      "typ": "ordnen",
+      "de": "Wie geht es dir?",
+      "woerter": [
+        "stai",
+        "Come"
+      ],
+      "erlaubt": [
+        "Come stai"
+      ]
+    },
+    {
+      "id": "a6",
+      "typ": "freitext",
+      "frage": "Schreibe auf Italienisch: Mir geht es gut, danke.",
+      "erlaubt": [
+        "Sto bene, grazie",
+        "Sto bene grazie",
+        "Io sto bene, grazie"
+      ],
+      "muster": "Sto bene, grazie."
+    },
+    {
+      "id": "a7",
+      "typ": "freitext",
+      "frage": "Schreibe auf Italienisch (höflich): Wie geht es Ihnen?",
+      "erlaubt": [
+        "Come sta"
+      ],
+      "muster": "Come sta?"
+    }
+  ]
+}

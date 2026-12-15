@@ -56,7 +56,9 @@
       if (richtig) ergebnis.richtig++;
       zeigeSchritt(einheit, schritte, i + 1, ergebnis);
     };
-    const kopf = h('div', { klasse: 'schritt' }, `${einheit.titel} · Schritt ${i + 1} von ${schritte.length}`);
+    const kopf = h('div', { klasse: 'kopfzeile' },
+      h('span', { klasse: 'schritt' }, `${einheit.titel} · Schritt ${i + 1} von ${schritte.length}`),
+      h('button', { klasse: 'klein', type: 'button', klick: zeigeMenue }, 'Menü'));
     if (s.art === 'dialog') wurzel.append(kopf, dialogKarte(s.daten, () => weiter(false)));
     else if (s.art === 'erklaerung') wurzel.append(kopf, erklaerungKarte(s.daten, () => weiter(false)));
     else wurzel.append(kopf, aufgabeKarte(s.daten, weiter));
@@ -185,11 +187,48 @@
     return karte;
   }
 
+  // Fortschritt nur im eigenen Browser, ohne Konto. Fehlt der Speicher, läuft die App trotzdem.
+  const SCHLUESSEL = 'bablo-fortschritt-v1';
+  function ladeFortschritt() {
+    try { return JSON.parse(localStorage.getItem(SCHLUESSEL)) || {}; } catch (e) { return {}; }
+  }
+  function speichereFortschritt(id, ergebnis) {
+    try {
+      const f = ladeFortschritt();
+      const alt = f[id];
+      const besser = !alt || ergebnis.richtig >= alt.richtig;
+      f[id] = { fertig: true, richtig: besser ? ergebnis.richtig : alt.richtig, gesamt: ergebnis.gesamt };
+      localStorage.setItem(SCHLUESSEL, JSON.stringify(f));
+    } catch (e) { /* ohne Speicher weiterlaufen */ }
+  }
+
   function zeigeEnde(einheit, ergebnis) {
+    speichereFortschritt(einheit.id, ergebnis);
     wurzel.append(h('div', { klasse: 'karte' },
       h('h2', {}, 'Geschafft!'),
       h('p', {}, `Du hast ${ergebnis.richtig} von ${ergebnis.gesamt} Aufgaben auf Anhieb richtig gelöst.`),
-      h('div', { klasse: 'aktionen' }, h('button', { klasse: 'haupt', type: 'button', klick: () => start(einheit.__roh) }, 'Noch einmal'))));
+      h('div', { klasse: 'aktionen' },
+        h('button', { klasse: 'haupt', type: 'button', klick: zeigeMenue }, 'Zum Menü'),
+        h('button', { type: 'button', klick: () => start(einheit.__roh) }, 'Noch einmal'))));
+  }
+
+  let alleEinheiten = [];
+  function zeigeMenue() {
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+    const fortschritt = ladeFortschritt();
+    wurzel.replaceChildren(h('div', { klasse: 'schritt' }, 'Einheiten Italienisch A1'));
+    alleEinheiten.forEach((roh, nr) => {
+      const sichtbar = L.filtereEinheit(roh, modus);
+      const leer = !sichtbar.dialoge.length && !sichtbar.erklaerungen.length && !sichtbar.aufgaben.length;
+      const f = fortschritt[roh.id];
+      const unter = leer ? 'Wartet auf die Prüfung durch einen Muttersprachler'
+        : f ? `Erledigt · ${f.richtig} von ${f.gesamt} auf Anhieb richtig` : `${sichtbar.aufgaben.length} Aufgaben`;
+      const knopf = h('button', { type: 'button', klasse: 'einheit' + (f ? ' fertig' : '') },
+        h('strong', {}, `${nr + 1}. ${roh.titel}`), h('span', { klasse: 'leise' }, unter));
+      if (leer) knopf.disabled = true;
+      knopf.addEventListener('click', () => start(roh));
+      wurzel.append(knopf);
+    });
   }
 
   function start(roh) {
@@ -205,8 +244,10 @@
   }
 
   if (modus === 'entwurf') document.getElementById('warnung').hidden = false;
-  fetch(window.BABLO_EINHEITEN[0])
-    .then((r) => { if (!r.ok) throw new Error('Einheit nicht gefunden'); return r.json(); })
-    .then(start)
-    .catch((e) => wurzel.replaceChildren(h('div', { klasse: 'karte' }, 'Die Einheit konnte nicht geladen werden: ' + e.message)));
+  Promise.all(window.BABLO_EINHEITEN.map((pfad) => fetch(pfad).then((r) => {
+    if (!r.ok) throw new Error(pfad + ' nicht gefunden');
+    return r.json();
+  })))
+    .then((liste) => { alleEinheiten = liste; zeigeMenue(); })
+    .catch((e) => wurzel.replaceChildren(h('div', { klasse: 'karte' }, 'Die Einheiten konnten nicht geladen werden: ' + e.message)));
 })();
