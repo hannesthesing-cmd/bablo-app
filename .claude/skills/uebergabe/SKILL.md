@@ -17,7 +17,10 @@ description: Schließt die Sitzung sauber ab. Schreibt den Stand in STEUERUNG.md
 - Gibt es Tests, laufen sie vorher. Schlägt einer fehl: nicht nach main, unter „Offen“ festhalten und mir sagen.
 - Alles mit deutscher Commit-Nachricht committen und auf main pushen. Bei eigenem Zweig nach main zusammenführen und pushen. Klappt das nicht, erklär mir Schritt für Schritt den Pull Request.
 - Mit git status prüfen, dass nichts offen ist.
-## 3. Ausgabe
+## 3. Artefakt
+- Gibt es eine sichtbare App, veröffentliche den Artefakt neu aus den Repo-Dateien (Stand nach dem Push) und nenne den Link. Gibt es noch keine, sage das in einem Satz.
+## 4. Ausgabe
+- Zusätzlich den Artefakt-Link, falls vorhanden.
 - Drei Zeilen: was gesichert wurde, Commit-Kürzel, nächster Schritt.
 - Dann den Startprompt für die nächste Sitzung als Codeblock:
   Neue Sitzung im Repository <Name>. Lies CLAUDE.md und STEUERUNG.md. Letzte Übergabe vom <Datum>: <ein Satz, was erledigt ist>. Nächster Schritt: <Aufgabe>. Nenn mir Leitsatz und nächsten Schritt und warte auf mein Okay.

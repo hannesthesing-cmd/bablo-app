@@ -32,5 +32,8 @@ Eine neue Funktion, die mehr als eine Datei betrifft, beginnt im Planmodus: lese
 ## Übergabe
 Bei „Übergabe“ nutzt du den Skill uebergabe. Schlag sie von dir aus vor, wenn eine Änderung fertig und gepusht ist oder der Verlauf lang wird.
 
+## Artefakt
+Die App liegt als normale Dateien im Repo. Sobald es etwas Sichtbares gibt, gibt es einen Artefakt (Vorschau der App), der aus genau diesen Dateien veröffentlicht wird. Nach jeder Änderung an der App veröffentliche ich ihn neu und gebe dir den Link. Bei jeder Übergabe veröffentliche ich ihn ebenfalls neu. Der Artefakt bleibt privat, die Sichtbarkeit ändere ich nicht. Link: [unklar] wird nach der ersten Veröffentlichung eingetragen.
+
 ## Arbeitsregeln
 Ich bin Anfänger, erklär nach jeder Aufgabe in einfachen Worten, was du geändert hast und warum. Lies vor jeder Änderung die betroffenen Dateien. Keine Sicherungskopien, Git speichert alles. Zugangsdaten nie in den Code. Gibt es Tests, laufen sie vor jedem Commit; schlägt einer fehl, wird nicht committet. Jede Aufgabe ist ein Commit mit deutscher Nachricht.
