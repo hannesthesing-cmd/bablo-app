@@ -2,6 +2,9 @@
 
 Neueste oben, je mit Datum und Begründung.
 
+- 15.12.2026 – Es wird zuerst ein Grundkonzept an den ersten 1 bis 2 Einheiten entwickelt, danach auf weitere Einheiten und Stufen übertragen. Begründung: Wenn die Methode nicht trägt, soll nur wenig umgebaut werden müssen. Der Umfang der fertigen App ist nach oben offen.
+- 15.12.2026 – Freitext ist von Anfang an möglich, damit man das Schreiben übt. Die App prüft ihn mit erlaubten Antworten (siehe unten), nicht mit einer KI. Begründung: Der Besitzer will Schreiben von Beginn an lernen. Hinweis: Frei erfundene Sätze kann die App nicht sicher bewerten, dort gibt es nur eine Musterlösung zum Selbstvergleich. (Der Stuhlkreis hatte „kein Freitext am Anfang“ empfohlen; diese Entscheidung weicht bewusst davon ab.)
+- 15.12.2026 – Jeder Lerninhalt trägt den Vermerk „geprüft“ oder „ungeprüft“ (mit Datum und Prüfer). Nur geprüfte Inhalte kommen in die veröffentlichte App. Begründung: Die Sprachausgabe liest Fehler überzeugend vor, deshalb dürfen keine ungeprüften Inhalte bei den Lernenden landen.
 - 15.12.2026 – Die App wird als Artefakt mitgezeigt, nach jeder App-Änderung und bei jeder Übergabe neu veröffentlicht, immer aus den Repo-Dateien. Begründung: Der Besitzer will den Aufbau jederzeit sehen; eine Quelle verhindert, dass Artefakt und Repo auseinanderlaufen.
 - 15.12.2026 – Erste Version nur für Niveau A1, langfristiges Ziel B1. Begründung: So lässt sich früh prüfen, ob der Lernansatz funktioniert.
 - 15.12.2026 – Nachsprechen ist frei, die App bewertet nicht. Begründung: Sprachbewertung ist technisch aufwendig und ungenau; Vorlesen genügt für den Start.
