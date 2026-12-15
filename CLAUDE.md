@@ -12,6 +12,7 @@ bablo-app ist eine App zum Italienischlernen für Deutschsprachige. Sie soll Auf
 - `index.html`, `style.css`, `app.js`, `logik.js`, `config.js` – die App (ohne Build). `logik.js` prüft Antworten und den Prüfvermerk.
 - `inhalt/` – Lerneinheiten als JSON, Format in `inhalt/FORMAT.md`.
 - `plaene/pruefung-inhalte.md` – Stand und Wege der Inhaltsprüfung.
+- `plaene/lehrplan.md` – Fahrplan von A1 bis B2 (nur Fahrplan, nicht fertig).
 - `pruefen/` – Tests.
 - `test/` – nur selbst erfundene Testdaten, keine echten Daten.
 - `.claude/skills/uebergabe/` – Skill zum sauberen Sitzungsabschluss.

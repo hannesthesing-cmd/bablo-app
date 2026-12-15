@@ -67,6 +67,7 @@
       dialoge: sicht(einheit.dialoge),
       erklaerungen: sicht(einheit.erklaerungen),
       aufgaben: sicht(einheit.aufgaben),
+      vokabeln: sicht(einheit.vokabeln),
     });
   }
 

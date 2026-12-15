@@ -10,7 +10,7 @@ main { max-width:640px; margin:0 auto; padding:8px 16px 48px; }
 .schritt { font-size:14px; color:#555; text-transform:uppercase; letter-spacing:.04em; }
 h2 { margin:4px 0 12px; font-size:22px; }
 .zeile { display:flex; gap:10px; align-items:flex-start; margin:12px 0; }
-.zeile .sprecher { font-weight:600; min-width:56px; }
+.zeile .sprecher { font-weight:600; min-width:92px; max-width:92px; font-size:15px; }
 .it { font-size:20px; }
 .de { color:#555; font-size:16px; }
 button { font:inherit; min-height:48px; padding:8px 16px; border-radius:10px; border:1px solid var(--akzent); background:#fff; color:var(--akzent); cursor:pointer; }
@@ -35,3 +35,17 @@ input[type=text] { width:100%; min-height:48px; padding:8px 12px; font:inherit; 
 button.einheit { display:flex; flex-direction:column; align-items:flex-start; gap:2px; width:100%; margin:10px 0; padding:14px 16px; text-align:left; }
 button.einheit.fertig { border-color:var(--gut); background:#e9f5ef; }
 button.einheit:disabled { background:#eee; border-color:var(--rand); color:#666; }
+#reiter { display:flex; gap:8px; max-width:640px; margin:0 auto; padding:4px 16px 0; }
+button.reiter { flex:1; min-height:44px; padding:6px 8px; border-radius:10px 10px 0 0; border:1px solid var(--rand); border-bottom:2px solid var(--rand); background:#fff; color:#444; font-size:16px; }
+button.reiter.aktiv { background:var(--akzent); border-color:var(--akzent); color:#fff; }
+.zeile.luecke .it { color:#888; }
+.vokabel { padding:10px 0; border-bottom:1px solid var(--rand); }
+.vokabel:last-child { border-bottom:none; }
+.vokabel-kopf { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+.beispiel { margin-top:12px; padding:10px 12px; background:#eef2f7; border-radius:10px; }
+.box { font-size:13px; color:var(--akzent); }
+button.reiter { font-size:15px; padding:6px 4px; white-space:nowrap; }
+.zaehler { display:inline-block; margin-left:5px; padding:0 6px; min-width:22px; border-radius:11px; background:#d97706; color:#fff; font-size:12px; line-height:20px; }
+#reiter { gap:6px; }
+.kopfzeile .schritt { flex:1; min-width:0; }
+.kopfzeile button { flex-shrink:0; }

@@ -17,7 +17,7 @@ bablo-app bringt Lernenden Italienisch so bei, dass sie die Sprache wirklich ver
 - Keine weiteren Sprachen, bevor Italienisch trägt.
 
 ## Stand (15.12.2026)
-Die App läuft als Web-App mit Einheitenübersicht, gespeichertem Fortschritt und vier Einheiten (Sich vorstellen, Begrüßen und höflich sein, Zahlen und Alter, Im Café). Alle Inhalte sind Entwürfe von Claude und **noch nicht von einem Muttersprachler geprüft**. Tests laufen (12 bestanden), ein Artefakt zeigt den Stand.
+Die App läuft mit den Reitern Lernen, Vokabeln und Wiederholen. Vier Einheiten (A1) sind ausgebaut: je 2 bis 3 Dialoge, 4 bis 6 Erklärungen, 15 bis 16 Aufgaben (inkl. Fehlerjagd und Gespräch) und 14 bis 18 Vokabeln mit Beispielsätzen. Die Wiederholung nach Abstand (Boxen 1 bis 5) ist eingebaut. Alle Inhalte sind Entwürfe von Claude und **noch nicht von einem Muttersprachler geprüft**. Der Fahrplan bis B2 steht in plaene/lehrplan.md.
 
 ## Nächster Schritt
 Die Inhalte der Einheiten 1 bis 4 von Muttersprachlern prüfen lassen (Tandem oder Forum, siehe plaene/pruefung-inhalte.md) und erst danach den Vermerk auf „geprueft“ setzen.
@@ -29,6 +29,7 @@ Siehe plaene/ideen.md.
 Noch keine.
 
 ## Verlauf
+15.12.2026 – Einheiten ausgebaut, Reiter Vokabeln und Wiederholen, Fehlerjagd und Gespräch, Lehrplan bis B2 aufgeschrieben.
 15.12.2026 – App mit Einheitenübersicht, Fortschritt und Einheiten 1–4 als Entwurf gebaut, Artefakt veröffentlicht.
 15.12.2026 – Stuhlkreis Lernmethode und Entscheidungen zu Freitext, Prüfvermerk und Start mit 1–2 Einheiten.
 15.12.2026 – Leitsatz, Ziel und Nicht-Ziele festgelegt (Italienisch, A1 zuerst).

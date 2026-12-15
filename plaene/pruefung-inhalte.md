@@ -3,7 +3,8 @@
 Alle Inhalte in `inhalt/` haben einen Prüfvermerk (`ungeprueft` oder `geprueft`). Nur `geprueft` kommt in die veröffentlichte App.
 
 ## Stand
-- einheit-01 (Sich vorstellen), einheit-02 (Begrüßen und höflich sein), einheit-03 (Zahlen und Alter), einheit-04 (Im Café): alle **ungeprüft**, nur Entwurf (15.12.2026, von Claude geschrieben, nicht von einem Muttersprachler geprüft).
+Umfang pro Einheit: 2 bis 3 Dialoge, 4 bis 6 Erklärungen, 15 bis 16 Aufgaben, 14 bis 18 Vokabeln. Zu prüfen sind alle vier JSON-Dateien in `inhalt/` vollständig (Italienisch und deutsche Übersetzungen).
+- einheit-01 (Sich vorstellen), einheit-02 (Begrüßen und höflich sein), einheit-03 (Zahlen und Alter), einheit-04 (Im Café): alle **ungeprüft**, nur Entwurf (ausgebaut am 15.12.2026, von Claude geschrieben, nicht von einem Muttersprachler geprüft).
 
 ## Prüfwege (kostenlos zuerst)
 1. Sprachtausch-App (z. B. Tandem, HelloTalk): einzelne Sätze von Muttersprachlern gegenlesen lassen.

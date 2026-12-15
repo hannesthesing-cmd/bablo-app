@@ -159,3 +159,9 @@ test('Aufgaben-IDs sind je Einheit eindeutig (wichtig für die Wiederholung)', (
     assert.strictEqual(new Set(ids).size, ids.length, u.id);
   }
 });
+
+test('Vokabeln folgen dem Prüfvermerk der Einheit', () => {
+  const u = { id: 'x', status: { pruefung: 'ungeprueft' }, dialoge: [], erklaerungen: [], aufgaben: [], vokabeln: [{ it: 'a' }, { it: 'b', status: { pruefung: 'geprueft' } }] };
+  assert.strictEqual(L.filtereEinheit(u, 'veroeffentlicht').vokabeln.length, 1);
+  assert.strictEqual(L.filtereEinheit(u, 'entwurf').vokabeln.length, 2);
+});
