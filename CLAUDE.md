@@ -9,13 +9,18 @@ bablo-app ist eine App zum Italienischlernen für Deutschsprachige. Sie soll Auf
 - `plaene/ideen.md` – Ideen mit Datum und Bewertung (passt / passt nicht / später).
 - `plaene/entscheidungen.md` – Entscheidungen mit Datum und Begründung, neueste oben.
 - `plaene/archiv-steuerung.md` – Erledigtes aus STEUERUNG.md, wörtlich verschoben.
+- `index.html`, `style.css`, `app.js`, `logik.js`, `config.js` – die App (ohne Build). `logik.js` prüft Antworten und den Prüfvermerk.
+- `inhalt/` – Lerneinheiten als JSON, Format in `inhalt/FORMAT.md`.
+- `plaene/pruefung-inhalte.md` – Stand und Wege der Inhaltsprüfung.
 - `pruefen/` – Tests.
 - `test/` – nur selbst erfundene Testdaten, keine echten Daten.
 - `.claude/skills/uebergabe/` – Skill zum sauberen Sitzungsabschluss.
 - `.claude/skills/stuhlkreis/` – Skill für die Bewertung aus mehreren Rollen.
 
 ## Start
-[unklar] Es gibt noch keinen Code, also noch keinen Start. Wird ergänzt, sobald es etwas Lauffähiges gibt.
+- App lokal ansehen: im Hauptordner `python3 -m http.server 8765` starten und http://localhost:8765/ öffnen (nicht die Datei direkt öffnen, die App lädt Daten per fetch).
+- Tests: `node --test pruefen/logik.test.js`
+- Modus in `config.js`: `entwurf` zeigt auch ungeprüfte Inhalte. Vor dem Einschalten von GitHub Pages auf `veroeffentlicht` stellen.
 
 ## Grenzen
 - Das Repo ist öffentlich: keine privaten Daten, keine Zugangsdaten, keine echten Personen- oder Firmendaten, auch nicht kurz oder zum späteren Löschen (der Verlauf bleibt sichtbar).
@@ -33,7 +38,7 @@ Eine neue Funktion, die mehr als eine Datei betrifft, beginnt im Planmodus: lese
 Bei „Übergabe“ nutzt du den Skill uebergabe. Schlag sie von dir aus vor, wenn eine Änderung fertig und gepusht ist oder der Verlauf lang wird.
 
 ## Artefakt
-Die App liegt als normale Dateien im Repo. Sobald es etwas Sichtbares gibt, gibt es einen Artefakt (Vorschau der App), der aus genau diesen Dateien veröffentlicht wird. Nach jeder Änderung an der App veröffentliche ich ihn neu und gebe dir den Link. Bei jeder Übergabe veröffentliche ich ihn ebenfalls neu. Der Artefakt bleibt privat, die Sichtbarkeit ändere ich nicht. Link: [unklar] wird nach der ersten Veröffentlichung eingetragen.
+Die App liegt als normale Dateien im Repo. Sobald es etwas Sichtbares gibt, gibt es einen Artefakt (Vorschau der App), der aus genau diesen Dateien veröffentlicht wird. Nach jeder Änderung an der App veröffentliche ich ihn neu und gebe dir den Link. Bei jeder Übergabe veröffentliche ich ihn ebenfalls neu. Der Artefakt bleibt privat, die Sichtbarkeit ändere ich nicht. Link: https://claude.ai/artifact/HSzHnhUr7yCGNHDhoqvfhH (Artefakt-Kennung 85331e62-2ed4-4667-be4b-d5de73ec3a80).
 
 ## Arbeitsregeln
 Ich bin Anfänger, erklär nach jeder Aufgabe in einfachen Worten, was du geändert hast und warum. Lies vor jeder Änderung die betroffenen Dateien. Keine Sicherungskopien, Git speichert alles. Zugangsdaten nie in den Code. Gibt es Tests, laufen sie vor jedem Commit; schlägt einer fehl, wird nicht committet. Jede Aufgabe ist ein Commit mit deutscher Nachricht.
