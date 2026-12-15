@@ -70,7 +70,63 @@
     });
   }
 
-  const api = { normalisiere, ohneAkzente, pruefeAntwort, effektiverStatus, istSichtbar, filtereEinheit };
+
+  // ---- Vokabeln ----
+  const TAG = 24 * 60 * 60 * 1000;
+
+  // Entfernt einen führenden Artikel, damit "il caffè" und "caffè" beide gelten.
+  function ohneArtikel(text, sprache) {
+    const t = normalisiere(text);
+    const muster = sprache === 'it' ? /^(il|lo|la|l|i|gli|le|un|uno|una) / : /^(der|die|das|ein|eine) /;
+    return t.replace(muster, '');
+  }
+
+  // Erlaubte Antworten für eine Vokabel. richtung: 'it-de' (Italienisch gezeigt) oder 'de-it'.
+  function erlaubteAntworten(karte, richtung) {
+    if (richtung === 'it-de') {
+      const basis = [karte.de].concat(karte.alt_de || []);
+      return basis.concat(basis.map((d) => ohneArtikel(d, 'de')));
+    }
+    return [karte.it, ohneArtikel(karte.it, 'it')];
+  }
+
+  function pruefeVokabel(eingabe, karte, richtung) {
+    return pruefeAntwort(eingabe, erlaubteAntworten(karte, richtung));
+  }
+
+  // ---- Wiederholung nach Abstand (Leitner: Box 1 bis 5) ----
+  const ABSTAENDE_TAGE = [1, 2, 4, 8, 16];
+
+  function bewerte(zustand, richtig, jetztMs) {
+    const alteBox = zustand && zustand.box ? zustand.box : 1;
+    const box = richtig ? Math.min(5, alteBox + 1) : 1;
+    return { box, faellig: jetztMs + ABSTAENDE_TAGE[box - 1] * TAG };
+  }
+
+  // Wählt Karten für eine Wiederholung: zuerst die überfälligen (älteste zuerst), dann neue.
+  // alleIds: alle möglichen Karten, zustaende: { id: { box, faellig } }
+  function waehleWiederholung(alleIds, zustaende, jetztMs, maximal) {
+    const faellig = [];
+    const neu = [];
+    for (const id of alleIds) {
+      const z = zustaende && zustaende[id];
+      if (!z) neu.push(id);
+      else if (z.faellig <= jetztMs) faellig.push({ id, faellig: z.faellig });
+    }
+    faellig.sort((a, b) => a.faellig - b.faellig);
+    return faellig.map((f) => f.id).concat(neu).slice(0, maximal);
+  }
+
+  function vokabelId(einheit, karte) { return 'v:' + einheit.id + ':' + karte.it; }
+  function aufgabeId(einheit, aufgabe) { return 'a:' + einheit.id + ':' + aufgabe.id; }
+
+  // Gespräch und Auswahl haben feste Antworten; für die Wiederholung zählt, ob der Index stimmt.
+  function pruefeAuswahl(index, aufgabe) {
+    return index === aufgabe.richtig;
+  }
+
+  const api = { normalisiere, ohneAkzente, pruefeAntwort, effektiverStatus, istSichtbar, filtereEinheit,
+    ohneArtikel, erlaubteAntworten, pruefeVokabel, ABSTAENDE_TAGE, TAG, bewerte, waehleWiederholung, vokabelId, aufgabeId, pruefeAuswahl };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else wurzel.Logik = api;
 })(typeof window !== 'undefined' ? window : this);

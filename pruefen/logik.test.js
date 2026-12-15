@@ -84,3 +84,45 @@ test('Aufgaben haben alle nötigen Felder', () => {
     }
   }
 });
+
+// ---- Vokabeln und Wiederholung ----
+test('Vokabel Italienisch nach Deutsch: mit und ohne Artikel richtig', () => {
+  const k = { it: 'il caffè', de: 'der Kaffee' };
+  assert.strictEqual(L.pruefeVokabel('der Kaffee', k, 'it-de').ergebnis, 'richtig');
+  assert.strictEqual(L.pruefeVokabel('Kaffee', k, 'it-de').ergebnis, 'richtig');
+  assert.strictEqual(L.pruefeVokabel('Tee', k, 'it-de').ergebnis, 'falsch');
+});
+
+test('Vokabel Deutsch nach Italienisch: Artikel optional, Akzent wird gemeldet', () => {
+  const k = { it: 'il caffè', de: 'der Kaffee' };
+  assert.strictEqual(L.pruefeVokabel('il caffè', k, 'de-it').ergebnis, 'richtig');
+  assert.strictEqual(L.pruefeVokabel('caffè', k, 'de-it').ergebnis, 'richtig');
+  assert.strictEqual(L.pruefeVokabel('caffe', k, 'de-it').ergebnis, 'akzent');
+});
+
+test('alternative deutsche Bedeutungen gelten', () => {
+  const k = { it: 'prego', de: 'bitte', alt_de: ['gern geschehen'] };
+  assert.strictEqual(L.pruefeVokabel('Gern geschehen', k, 'it-de').ergebnis, 'richtig');
+});
+
+test('richtig steigt eine Box, falsch geht zurück auf Box 1', () => {
+  const jetzt = 1000000;
+  const a = L.bewerte(undefined, true, jetzt);
+  assert.strictEqual(a.box, 2);
+  assert.strictEqual(a.faellig, jetzt + 2 * L.TAG);
+  assert.strictEqual(L.bewerte({ box: 5, faellig: 0 }, true, jetzt).box, 5);
+  assert.strictEqual(L.bewerte({ box: 4, faellig: 0 }, false, jetzt).box, 1);
+});
+
+test('Wiederholung: überfällige zuerst (älteste vorn), dann neue, nichts Nichtfälliges', () => {
+  const jetzt = 10 * L.TAG;
+  const z = { a: { box: 2, faellig: 5 * L.TAG }, b: { box: 3, faellig: 2 * L.TAG }, c: { box: 4, faellig: 20 * L.TAG } };
+  assert.deepStrictEqual(L.waehleWiederholung(['a', 'b', 'c', 'd'], z, jetzt, 10), ['b', 'a', 'd']);
+  assert.deepStrictEqual(L.waehleWiederholung(['a', 'b', 'c', 'd'], z, jetzt, 2), ['b', 'a']);
+  assert.deepStrictEqual(L.waehleWiederholung(['a'], {}, jetzt, 5), ['a']);
+});
+
+test('IDs sind eindeutig je Einheit', () => {
+  assert.notStrictEqual(L.vokabelId({ id: 'e1' }, { it: 'ciao' }), L.vokabelId({ id: 'e2' }, { it: 'ciao' }));
+  assert.notStrictEqual(L.aufgabeId({ id: 'e1' }, { id: 'a1' }), L.aufgabeId({ id: 'e1' }, { id: 'a2' }));
+});
